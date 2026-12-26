@@ -145,13 +145,13 @@ summary::-webkit-details-marker{display:none}
 <h2 style="color: #D9A05B; font-size: clamp(25px, 2.6vw, 38px); line-height: 1.6; letter-spacing: 0.06em"><span class="nw">同一件事，</span><span class="nw">你又從零開始了一次。</span></h2>
 <p style="margin-top: 20px; color: #F5EEE3"><span class="nw">每週有幾小時，</span><span class="nw">花在做完就歸零的事上？</span></p>
 <p style="margin-top: 14px; color: #F5EEE3"><span class="nw">怎麼算歸零？</span><span class="nw">做完之後，</span><span class="nw">沒有留下方法、證據或信任，</span><span class="nw">就算。</span></p>
-<p style="margin-top: 14px; color: #F5EEE3"><span class="nw">填好這三格，</span><span class="nw">看看等待的代價。</span></p>
+<p style="margin-top: 14px; color: #F5EEE3"><span class="nw">回答這三題，</span><span class="nw">看看等待的代價。</span></p>
 </div>
 <div style="flex: 1 1 440px; min-width: 0">
 <div class="f n1"><label for="b2"><span class="nw">每週花在</span><span class="nw">做完就歸零的事</span></label><span><input class="n" id="b2" type="text" inputmode="decimal" autocomplete="off" placeholder="請填入數字" value="{{ v.b2 }}" onChange="{{ on.b2 }}"><span style="display: inline-block; width: 2.6em; text-align: right">小時</span></span></div>
 <div class="f"><label for="b3">你的月收入</label><span><input class="n" id="b3" type="text" inputmode="decimal" autocomplete="off" placeholder="請填入數字" value="{{ v.b3 }}" onChange="{{ on.b3 }}"><span style="display: inline-block; width: 2.6em; text-align: right">元</span></span></div>
 <div class="f n1" aria-live="polite"><span style="line-height: 1.7; flex: 1 1 0; min-width: 0">自動換算時薪<br><span style="font-size: 16px; color: #C9CFC2"><span class="nw">月收入 × 12 ÷&nbsp;</span><span class="nw">一年 2,000 工時</span></span></span><span style="flex: none; white-space: nowrap"><span style="font-size: 22px; color: #D9A05B">{{ r2.rate }}</span><span style="display: inline-block; width: 2.6em; text-align: right">元</span></span></div>
-<div role="group" aria-label="如果不做任何改變，你打算什麼時候開始？" style="padding-top: 18px"><p><span class="nw">如果不做任何改變，</span><span class="nw">你打算什麼時候開始？</span></p>
+<div role="group" aria-label="你打算什麼時候開始改變？" style="padding-top: 18px"><p><span class="nw">你打算什麼時候</span><span class="nw">開始改變？</span></p>
 <div class="g3"><sc-for list="{{ whens }}" as="c" hint-placeholder-count="6"><button class="op sm" type="button" onClick="{{ c.pick }}" aria-pressed="{{ c.on }}">{{ c.t }}</button></sc-for></div></div>
 </div>
 <sc-if value="{{ bar.show }}" hint-placeholder-val="{{ false }}"><div class="bar"><sc-if value="{{ bar.top }}" hint-placeholder-val="{{ false }}"><span style="flex: 1 1 100%">{{ bar.top }}</span></sc-if><span>{{ bar.label }}</span><strong>{{ bar.value }}</strong></div></sc-if>
