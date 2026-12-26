@@ -1,472 +1,464 @@
 <!DOCTYPE html>
-
-<html class="scroll-smooth" lang="zh-TW">
-<head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<link href="logo.png" rel="icon"/>
-<title>職感菁英學院 ｜ 菁英專屬免費資源與職涯複利加速器</title>
-<meta content="職感菁英學院為高階幕僚、企業主管與成長型人才打造的五大免費資源：不行動成本計算機、幕僚觀察隨筆、資產升級共學群、影音播客與企業商業合作通道。" name="description"/>
-<!-- Tailwind CSS -->
-<script src="https://cdn.tailwindcss.com/3.4.17"></script>
-<!-- Lucide Icons -->
-<script src="https://unpkg.com/lucide@0.454.0/dist/umd/lucide.min.js"></script>
-<!-- Google Fonts: 繁體中文與經典襯線英文字型 -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&amp;display=swap" rel="stylesheet"/>
-<script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              black: '#070709',
-              dark: '#0E0E11',
-              charcoal: '#17171C',
-              surface: '#202026',
-              gold: '#D4AF37',
-              champagne: '#E6CA75',
-              softgold: '#F3E5AB',
-              darkgold: '#A37C22'
-            }
-          },
-          fontFamily: {
-            serif: ['"Microsoft JhengHei"', '"微軟正黑體"', '"PingFang TC"', 'sans-serif'],
-            sans: ['"Microsoft JhengHei"', '"微軟正黑體"', '"PingFang TC"', 'sans-serif'],
-            cinzel: ['"Cinzel"', 'serif'],
-          }
-        }
-      }
-    }
-  </script>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隱形成本計算機｜Ginger Lin 林逸蓁</title>
+<meta name="description" content="試算那些帳單沒有寄來，但不代表你沒有付的成本。選擇一個貼近你目前狀況的狀態，看看不行動的成本。">
+<link rel="icon" href="logo.png">
+<link rel="canonical" href="https://freeresources.elites888.com/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://freeresources.elites888.com/"><meta property="og:title" content="隱形成本計算機｜Ginger Lin 林逸蓁"><meta property="og:description" content="試算那些帳單沒有寄來，但不代表你沒有付的成本。選擇一個貼近你目前狀況的狀態，看看不行動的成本。">
 <style>
-    body {
-      font-family: "Microsoft JhengHei", "微軟正黑體", "PingFang TC", "Heiti TC", sans-serif;
-      background-color: #070709;
-      color: #F4F4F5;
-      overflow-x: hidden;
-    }
-    .gold-gradient-text {
-      background: linear-gradient(135deg, #FDF4D4 0%, #E6CA75 45%, #D4AF37 75%, #A88126 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    .btn-gold {
-      background: linear-gradient(135deg, #F3E5AB 0%, #E6CA75 40%, #D4AF37 80%, #BA912C 100%);
-      color: #121216;
-    }
-    .btn-gold:hover {
-      filter: brightness(1.08);
-    }
-    input[type=range] {
-      accent-color: #E6CA75;
-    }
-  </style>
-<style id="mobile-typo">
-h1,h2,h3,h4,blockquote,summary{text-wrap:balance}
-p,li,td,th,figcaption,label,dd{text-wrap:pretty}
-.ph{display:inline-block}
-@media (max-width:640px){
-  h1{font-size:26px !important; line-height:1.45 !important}
-  h2{font-size:22px !important; line-height:1.5 !important}
-  h3{font-size:18px !important; line-height:1.5 !important}
-}
+:root{color-scheme:only light}
+body{margin:0;background:#2B211C}
+a{color:#8A5427}a:hover{color:#8A5427}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid #8A5427;outline-offset:3px}
+.dk a:focus-visible,.dk button:focus-visible{outline-color:#8A5427}
+h1,h2,h3,p,ul{margin:0;padding:0}
+h1,h2,h3{font-weight:400;text-wrap:balance}
+p{text-wrap:pretty}
+button,input{font:inherit;letter-spacing:inherit;color:inherit}
+.nw{display:inline-block}
+.en{position:absolute;top:7px;right:24px;pointer-events:none;user-select:none;line-height:1}
+.en::before{content:"11981   419 488 71   591 718 9181419   7127321 893   9168   51 718   888  ";white-space:pre;font-size:10px;letter-spacing:0;color:rgba(250,251,253,.3)}
+.lr{display:flex;flex-wrap:wrap;width:100%;min-height:68px;box-sizing:border-box;align-items:center;gap:0 20px;padding:12px 0;background:none;border:0;border-bottom:1px solid #D9C6AC;text-align:left;cursor:pointer}
+.lr:hover .lt{color:#8A5427}
+.ic{flex:none;width:52px;height:52px}.ic path{stroke:#8A5427;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none}.ic .i2{fill:#D9A05B;stroke:none}.ic .i3{stroke-dasharray:3 4}.lr[aria-pressed=true] .ic .i2{fill:#7A1F2B}
+.g3{margin-top:12px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.g3 .op{text-align:center;padding:4px 2px;white-space:nowrap}
+span:empty{margin:0!important}
+.f{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 20px;padding:14px 0;border-bottom:1px solid #D9C6AC}
+.f input{box-sizing:border-box;min-height:44px;border:0;border-bottom:2px solid #8A5427;border-radius:0;background:transparent;padding:4px 2px}
+.f input.n{width:112px;text-align:right;font-size:22px;appearance:textfield;-moz-appearance:textfield}
+.f input::placeholder{color:#7A655A;opacity:1;font-size:17px}.f input.n::placeholder{font-size:16px;letter-spacing:0}.f input::-webkit-inner-spin-button{appearance:none}
+.op{min-height:48px;padding:8px 18px;border:1px solid #8A5427;background:transparent;cursor:pointer;text-align:left}
+.op[aria-pressed=true]{background:#8A5427;border-color:#8A5427;color:#2B211C}
+.bar{display:none;flex-wrap:wrap}.op.sm{min-height:44px;padding:4px 14px}.dk .op{border-color:#9C6B74}.dk .op[aria-pressed=true]{background:#8A5427;border-color:#8A5427;color:#2B211C}
+@media (max-width:820px){.bar{position:sticky;bottom:0;z-index:2;flex:1 1 100%;margin:0 -24px;padding:10px 24px;display:flex;align-items:baseline;justify-content:space-between;background:#8A5427;color:#2B211C;font-size:17px}.bar strong{font-weight:400;font-size:24px;color:#8A5427}}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:7px;list-style:none}
+summary::-webkit-details-marker{display:none}
+@media (max-width:430px){.f{column-gap:12px}.f input.n{width:92px}.en{right:20px}.en::before{font-size:8.5px}}
+.d{background-color:#0D2620;color:#F5EEE3}.l{background:#F5EEE3;color:#2B211C}
+.g{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.18 0 0 0 -.085'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(ellipse 80% 95% at 15% 10%,#1D4236 0%,#143229 48%,#0D2620 100%)}
+.d a{color:#D9A05B}.l a{color:#8A5427}.d summary{color:#D9A05B!important}
+.d .f{border-color:#4A5A45}.d .f input{border-color:#D9A05B;color:#F5EEE3}.d .f input::placeholder{color:#A9B3A6}
+.d .op{border-color:#D9A05B;color:#F5EEE3}.d .op[aria-pressed=true]{background:#D9A05B;border-color:#D9A05B;color:#0D2620}
+.bar{background:#F5EEE3!important;color:#2B211C!important}.bar strong{color:#7A1F2B!important}
+.d :focus-visible{outline-color:#D9A05B!important}
+@media (max-width:430px){.k3>div{flex-wrap:nowrap!important}.k3 .op.sm{flex:1 1 0;padding:4px 2px;text-align:center;white-space:nowrap}}
+.lt{font-size:20px;text-wrap:balance}@media (max-width:430px){.lt{font-size:18px}.lr{gap:0 14px}}
+.u .op.sm{padding:4px 12px}
 
-</style>
-</head>
-<body class="selection:bg-[#D4AF37] selection:text-black">
-<!-- 頂部浮動導覽列 -->
-<nav class="fixed top-0 left-0 right-0 z-50 bg-[#070709]/92 backdrop-blur-md border-b border-[#24242C] py-3.5 px-4 sm:px-8">
-<div class="max-w-6xl mx-auto flex items-center justify-between">
-<div class="flex items-center gap-3">
-<img alt="職感菁英學院" class="h-9 w-9 object-contain drop-shadow-[0_0_8px_rgba(212,175,55,0.45)]" src="logo.png"/>
-<div>
-<span class="font-serif font-black tracking-wider gold-gradient-text text-base sm:text-lg"><span class="phw"><span class="ph">職感菁英學院</span></span></span>
-<span class="hidden sm:inline-block text-[11px] gold-gradient-text ml-2 font-mono tracking-widest">THE ELITE ACADEMY</span>
-</div>
-</div>
-<div class="flex items-center gap-2 sm:gap-4">
-<a class="hidden md:inline-block text-xs font-semibold text-zinc-300 hover:text-[#E6CA75] transition" href="#calculator"><span class="phw"><span class="ph">成本計算機</span></span></a>
-<a class="hidden md:inline-block text-xs font-semibold text-zinc-300 hover:text-[#E6CA75] transition" href="#resources"><span class="phw"><span class="ph">成長資源</span></span></a>
-<a class="hidden md:inline-block text-xs font-semibold text-[#E6CA75] hover:text-white transition" href="https://workshop.elites888.com/"><span class="phw"><span class="ph">一日工作坊</span></span></a>
-<a class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full btn-gold font-black text-xs shadow-md transition transform hover:scale-105" href="https://book.elites888.com/">
-<i class="w-3.5 h-3.5" data-lucide="book"></i>
-<span><span class="phw"><span class="ph">《把資歷變資產》新書</span></span></span>
-</a>
-</div>
-</div>
-</nav>
-<!-- 首屏英雄視覺區 -->
-<header class="pt-28 pb-14 sm:pt-36 sm:pb-20 px-4 sm:px-8 relative overflow-hidden bg-gradient-to-b from-[#070709] via-[#0F0F14] to-[#070709] text-center">
-<div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-[#D4AF37]/8 blur-[160px] pointer-events-none rounded-full"></div>
-<div class="max-w-4xl mx-auto space-y-6 relative z-10">
-<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#16161D] text-[#E6CA75] border border-[#D4AF37]/35 text-xs sm:text-sm font-semibold tracking-wide">
-<i class="w-4 h-4 text-[#E6CA75]" data-lucide="sparkles"></i>
-<span><span class="phw"><span class="ph">ELITE RESOURCES</span> <span class="ph">｜ 菁英專屬免費資源</span></span></span>
-</div>
-<h1 class="text-3xl sm:text-5xl lg:text-6xl font-black font-serif tracking-tight leading-tight">
-<span class="block text-zinc-100"><span class="phw"><span class="ph">從「累積資歷」到</span><span class="ph">「配置資產」</span></span></span>
-<span class="gold-gradient-text block mt-1"><span class="phw"><span class="ph">開啟你的職涯複利加速器</span></span></span>
-</h1>
-<p class="text-zinc-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-        在走向資產的路上，你不必單打獨鬥。職感菁英學院由 <strong class="text-[#E6CA75]">20 年大型集團經營層幕僚 Ginger Lin</strong><span class="phw"> 創立，精選五大高價值免費資源與實踐工具，協助你把每一份投入，累積成能持續創造價值的個人與<span class="ph">組織資產。</span>
-      </span></p>
-<!-- 快捷錨點 -->
-<div class="pt-2 flex flex-wrap items-center justify-center gap-3 text-xs sm:text-sm">
-<a class="px-5 py-2.5 rounded-xl bg-[#161620] border border-[#D4AF37]/40 text-[#E6CA75] hover:bg-[#20202C] transition flex items-center gap-2" href="#calculator">
-<i class="w-4 h-4" data-lucide="calculator"></i>
-<span><span class="phw"><span class="ph">不行動的成本計算機</span></span></span>
-</a>
-<a class="px-5 py-2.5 rounded-xl bg-[#161620] border border-zinc-700 hover:border-[#D4AF37]/40 text-zinc-200 transition flex items-center gap-2" href="#newsletter">
-<i class="w-4 h-4 text-[#E6CA75]" data-lucide="mail"></i>
-<span><span class="phw"><span class="ph">幕僚觀察隨筆</span></span></span>
-</a>
-<a class="px-5 py-2.5 rounded-xl bg-[#161620] border border-zinc-700 hover:border-[#D4AF37]/40 text-zinc-200 transition flex items-center gap-2" href="#skool">
-<i class="w-4 h-4 text-[#E6CA75]" data-lucide="lock"></i>
-<span><span class="phw"><span class="ph">資產升級共學群</span></span></span>
-</a>
-<a class="px-5 py-2.5 rounded-xl bg-[#221B0A] border border-[#D4AF37]/60 text-[#E6CA75] hover:bg-[#2F240E] transition flex items-center gap-2 font-bold" href="https://workshop.elites888.com/">
-<i class="w-4 h-4" data-lucide="calendar-check"></i>
-<span><span class="phw"><span class="ph">1/16 一日實戰工作坊</span></span></span>
-</a>
-</div>
+.n1{flex-wrap:nowrap}.n1 label{min-width:0;line-height:1.7}.n1>span{flex:none}
+.lr{border-color:#D9C6AC}.lr:hover .lt{color:#8A5427}
+</style></head><body><template id="t">
+<div style="font-family: 'Microsoft JhengHei', '微軟正黑體', 'PingFang TC', 'Heiti TC', 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif; font-size: 18px; line-height: 1.9; letter-spacing: 0.04em; color: #2B211C; background: #F5EEE3; overflow-x: clip">
+
+<header style="position: relative; background: #F5EEE3">
+<div class="en" aria-hidden="true"></div>
+<div style="box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: 20px 24px">
+<a href="https://ginger.elites888.com/" style="color: #2B211C; text-decoration: none; font-size: 20px; letter-spacing: 0.08em; white-space: nowrap">Ginger Lin 林逸蓁</a>
 </div>
 </header>
-<!-- 模組 1：不行動的成本計算機（互動式體驗） -->
-<section class="py-16 sm:py-24 px-4 sm:px-8 bg-[#0B0B0E] border-y border-[#22222B] relative" id="calculator">
-<div class="max-w-5xl mx-auto space-y-10">
-<!-- 區塊標題與對象/效益 -->
-<div class="text-center space-y-3">
-<h2 class="text-3xl sm:text-4xl font-serif font-black text-white"><span class="phw">
-          <span class="ph">【不行動的成本計算機】</span></span><br/>
-<span class="gold-gradient-text"><span class="phw"><span class="ph">算一算：</span><span class="ph">晚一點開始，</span><span class="ph">流失了多少時間價值？</span></span></span>
-</h2>
+
+<section style="background: #F5EEE3">
+<div style="box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: clamp(28px, 5vw, 64px) 24px clamp(48px, 6vw, 80px); display: flex; flex-wrap: wrap; gap: 40px clamp(40px, 7vw, 96px); align-items: flex-end">
+<div style="flex: 1 1 380px; min-width: 0">
+<h1 style="color: #8A5427; font-weight: 700; font-size: clamp(34px, 4.2vw, 58px); line-height: 1.4; letter-spacing: 0.06em">隱形成本計算機</h1>
+<p style="margin-top: 18px; font-size: clamp(20px, 1.9vw, 25px); line-height: 1.8; color: #2B211C"><span class="nw">試算那些帳單沒有寄來，</span><br><span class="nw">但不代表你沒有付的成本。</span></p>
 </div>
-<!-- 對象與效益說明卡 -->
-<div class="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-4xl mx-auto">
-<div class="p-4 rounded-xl bg-[#141419] border border-zinc-800 flex items-start gap-3">
-<div class="p-2 rounded-lg bg-[#D4AF37]/15 text-[#E6CA75] shrink-0 mt-0.5">
-<i class="w-4 h-4" data-lucide="target"></i>
-</div>
-<div>
-<h4 class="text-xs font-bold text-zinc-400 font-mono tracking-wider"><span class="phw"><span class="ph">適合對象</span></span></h4>
-<p class="text-sm font-semibold text-zinc-200 mt-0.5"><span class="phw"><span class="ph">想讓收入往上走，</span><span class="ph">卻總是告訴自己「再等等」的你。</span></span></p>
-</div>
-</div>
-<div class="p-4 rounded-xl bg-[#141419] border border-zinc-800 flex items-start gap-3">
-<div class="p-2 rounded-lg bg-[#D4AF37]/15 text-[#E6CA75] shrink-0 mt-0.5">
-<i class="w-4 h-4" data-lucide="gift"></i>
-</div>
-<div>
-<h4 class="text-xs font-bold text-zinc-400 font-mono tracking-wider"><span class="phw"><span class="ph">專屬好處</span></span></h4>
-<p class="text-sm font-semibold text-zinc-200 mt-0.5"><span class="phw"><span class="ph">30 秒換算：</span><span class="ph">輸入薪資與每週時數，</span><span class="ph">看見沒有累積成資產的時間價值。</span></span></p>
-</div>
-</div>
-</div>
-<!-- 互動計算機主體 (Grid 兩欄) -->
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start max-w-5xl mx-auto">
-<!-- 左側：輸入 -->
-<div class="lg:col-span-6 p-6 sm:p-8 rounded-2xl bg-[#121217] border border-[#D4AF37]/35 shadow-xl space-y-7">
-<div class="space-y-2">
-<div class="flex items-center justify-between gap-3 flex-wrap">
-<label for="salary" class="text-zinc-300 font-medium text-sm">目前薪資</label>
-<div class="inline-flex rounded-full border border-[#D4AF37]/40 p-0.5 text-xs" role="group" aria-label="薪資單位">
-<button type="button" data-unit="month" class="unitBtn rounded-full px-4 py-1.5 font-bold">月薪</button>
-<button type="button" data-unit="year" class="unitBtn rounded-full px-4 py-1.5 font-bold">年薪</button>
-</div>
-</div>
-<div class="flex items-center gap-2"><span class="text-zinc-400 text-sm">NT$</span><input id="salary" type="number" inputmode="numeric" min="0" step="1000" value="50000" class="w-full rounded-xl bg-zinc-900 border border-[#D4AF37]/30 px-3 py-2.5 text-right text-lg font-bold text-zinc-100 focus:outline-none focus:border-[#E6CA75]"></div>
-<p id="salaryHint" class="text-[11px] text-zinc-500"></p>
-<div class="mt-2 p-4 rounded-xl bg-[#1A160B] border border-[#D4AF37]/40 flex items-center justify-between gap-3">
-<span class="text-sm text-zinc-300 whitespace-nowrap flex items-center gap-2"><i class="w-4 h-4 text-[#E6CA75]" data-lucide="calculator"></i>自動換算時薪</span>
-<span class="text-xl sm:text-2xl font-black text-zinc-100 whitespace-nowrap">NT$ <span id="curHr">250</span><span class="text-xs text-zinc-500 font-normal"> /hr</span></span>
-</div>
-</div>
-<div class="space-y-2">
-<div class="flex items-center justify-between gap-3">
-<label for="ideal" class="text-zinc-300 font-medium text-sm"><span class="ph">每週有幾小時，</span><span class="ph">花在做完就歸零的事上？</span></label>
-<div class="flex items-center gap-2 text-xs text-zinc-400 shrink-0"><input id="idealN" type="number" min="1" max="20" step="1" aria-label="每週小時數" class="w-20 rounded-lg bg-zinc-900 border border-[#D4AF37]/30 px-2 py-1.5 text-right text-zinc-100 focus:outline-none">小時</div>
-</div>
-<input class="w-full h-2 bg-zinc-800 rounded-lg cursor-pointer" id="ideal" max="20" min="1" step="1" type="range" value="5"/>
-<div class="flex justify-between text-[11px] text-zinc-500 font-mono"><span>1</span><span>20</span></div>
-<div class="mt-3 rounded-xl border border-amber-400/25 px-4 py-3 text-[11px] text-zinc-400 leading-[1.9]"><p class="text-zinc-200 font-medium">怎麼算「做完就歸零」？做完一件事，下面三樣都沒有，就算：</p><ul class="mt-1"><li class="flex gap-2"><span class="text-amber-400">✕</span><span><strong class="text-zinc-200">沒留下方法</strong>：下次遇到還要重做</span></li><li class="flex gap-2"><span class="text-amber-400">✕</span><span><strong class="text-zinc-200">沒留下證據</strong>：說不出成果或案例</span></li><li class="flex gap-2"><span class="text-amber-400">✕</span><span><strong class="text-zinc-200">沒留下信任</strong>：沒有人因此更想找你</span></li></ul><p class="mt-1">這些事不一定不重要，很多是非做不可的；差別在於，有沒有從中留下點什麼。</p></div>
-<p id="idealHint" class="text-[11px] text-amber-400"></p>
-</div>
-<div class="p-4 rounded-xl bg-[#141419] border border-zinc-800 flex items-center justify-between gap-3">
-<span class="text-sm text-zinc-300 whitespace-nowrap flex items-center gap-2"><i class="w-4 h-4 text-[#E6CA75]" data-lucide="trending-down"></i>每週流失的時間價值</span>
-<span class="text-xl sm:text-2xl font-black text-[#E6CA75] whitespace-nowrap">NT$ <span id="gap">1,500</span><span class="text-xs text-zinc-500 font-normal"> /週</span></span>
-</div>
-<div class="space-y-3">
-<p class="text-zinc-300 font-medium text-sm"><span class="ph">如果不做任何改變，</span><span class="ph">你打算什麼時候開始行動？</span></p>
-<div class="grid grid-cols-3 gap-2 text-sm" role="group" aria-label="打算開始的時間">
-<button type="button" class="startBtn rounded-xl border border-[#D4AF37]/30 px-2 py-2.5" data-m="0">現在</button>
-<button type="button" class="startBtn rounded-xl border border-[#D4AF37]/30 px-2 py-2.5" data-m="3">3 個月後</button>
-<button type="button" class="startBtn rounded-xl border border-[#D4AF37]/30 px-2 py-2.5" data-m="6">半年後</button>
-<button type="button" class="startBtn rounded-xl border border-[#D4AF37]/30 px-2 py-2.5" data-m="12">1 年後</button>
-<button type="button" class="startBtn rounded-xl border border-[#D4AF37]/30 px-2 py-2.5" data-m="24">2 年後</button>
-<button type="button" class="startBtn rounded-xl border border-[#D4AF37]/30 px-2 py-2.5" data-m="36" data-never="1">還沒想過</button>
-</div>
-</div>
-</div>
-<!-- 右側：結果 -->
-<div class="lg:col-span-6 p-6 sm:p-8 rounded-2xl bg-gradient-to-b from-[#181822] via-[#121217] to-[#0A0A0D] border-2 border-[#D4AF37]/50 shadow-2xl space-y-5">
-<div class="flex items-center justify-between border-b border-zinc-800 pb-3">
-<span class="text-xs font-mono uppercase tracking-widest text-[#E6CA75] font-bold">等待的代價</span>
-</div>
-<p id="lossLabel" class="text-sm text-[#E6CA75] font-semibold">晚 1 年開始，你沒意識到的損失</p>
-<p id="lossWrap" class="font-serif font-black gold-gradient-text leading-none whitespace-nowrap overflow-hidden" style="font-size:56px;">NT$ <span id="loss">78,000</span></p>
-<p id="formula" class="text-xs text-zinc-400 leading-relaxed"></p>
-<p id="lossNote" class="text-sm text-zinc-300 leading-relaxed"></p>
-<div class="pt-2 space-y-3">
-<a class="w-full py-3.5 rounded-xl btn-gold font-black text-sm text-center flex items-center justify-center gap-2 shadow-lg transition" href="https://workshop.elites888.com/">
-<i class="w-4 h-4" data-lucide="calendar-check"></i><span>想現在就開始？看 1/16 一日工作坊</span>
-</a>
-<a class="w-full py-3 rounded-xl border border-[#D4AF37]/40 text-[#E6CA75] text-sm font-bold text-center flex items-center justify-center gap-2 hover:bg-[#D4AF37]/10 transition" href="#resources">
-<i class="w-4 h-4" data-lucide="arrow-down"></i><span>或先從免費資源開始</span>
-</a>
-</div>
-<p class="text-[11px] text-zinc-500 leading-relaxed">※ 以一年約 2,000 工時估算（250 個工作天 × 8 小時），先換算你一小時的時間價值，再乘上每週花在「做完就歸零的事」上的時數與 52 週。重點不在薪水高低，而在時間有沒有累積成你的資產。數字僅供自我評估參考。</p>
-</div>
+<div style="flex: 1 1 440px; min-width: 0">
+<div style="display: flex; justify-content: space-between; padding-bottom: 10px; border-bottom: 2px solid #2B211C; gap: 12px; font-size: 16px; color: #2B211C"><span>選擇一個貼近你目前狀況的狀態</span></div>
+<sc-for list="{{ rows }}" as="r" hint-placeholder-count="4">
+<button class="lr" type="button" onClick="{{ r.pick }}" aria-pressed="{{ r.on }}">
+<svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path class="i1" d="{{ r.d1 }}"></path><path class="i2" d="{{ r.d2 }}"></path><path class="i3" d="{{ r.d3 }}"></path></svg>
+<span class="lt" style="flex: 1 1 0; min-width: 0; line-height: 1.6; color: {{ r.color }}; font-weight: {{ r.weight }}">{{ r.name }}</span>
+</button>
+</sc-for>
 </div>
 </div>
 </section>
-<!-- 模組 2-5：四大免費學習資源矩陣 -->
-<section class="py-16 sm:py-24 px-4 sm:px-8 bg-[#070709] relative" id="resources">
-<div class="max-w-5xl mx-auto space-y-12">
-<div class="text-center space-y-3">
-<span class="text-xs uppercase font-mono tracking-widest text-[#E6CA75] font-bold">CURATED RESOURCES</span>
-<h2 class="text-3xl sm:text-4xl font-serif font-black text-white"><span class="phw">
-          <span class="ph">職感菁英學院 ｜</span> </span><span class="gold-gradient-text"><span class="phw"><span class="ph">四大高價值成長資源</span></span></span>
-</h2>
-<p class="text-zinc-400 text-sm sm:text-base max-w-xl mx-auto"><span class="phw">
-          每個資源皆由 Ginger 親自規劃，<span class="ph">針對不同學習情境與階段目標，</span><span class="ph">陪你找到適合自己的下一步。</span>
-        </span></p>
+
+<main ref="{{ panel }}" style="scroll-margin-top: 0">
+
+<sc-if value="{{ s1 }}" hint-placeholder-val="{{ true }}">
+<div class="d g"><section style="box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: clamp(48px, 6vw, 80px) 24px; display: flex; flex-wrap: wrap; gap: 32px clamp(40px, 7vw, 96px)">
+<div style="flex: 1 1 340px; min-width: 0">
+<h2 style="color: #D9A05B; font-size: clamp(25px, 2.6vw, 38px); line-height: 1.6; letter-spacing: 0.06em"><span class="nw">不行動，也是一種行動，</span><span class="nw">所以也會有成本。</span></h2>
+<p style="margin-top: 20px; color: #F5EEE3"><span class="nw">你最近想要投資什麼，</span><span class="nw">卻覺得太貴負擔不起，</span><span class="nw">或是沒有時間？</span></p>
+<p style="margin-top: 14px; color: #F5EEE3"><span class="nw">填好這三格，</span><span class="nw">看看帳面以外的成本。</span></p>
 </div>
-<!-- 四大資源卡片 Grid -->
-<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
-<!-- 資源 A：電子報 (名單與 AI 指令) -->
-<div class="rounded-2xl p-7 bg-[#121217] border border-[#D4AF37]/35 hover:border-[#D4AF37]/80 transition flex flex-col justify-between space-y-6 shadow-xl relative group" id="newsletter">
-<div class="space-y-4">
-<div class="flex items-center justify-between">
-<span class="px-3 py-1 rounded-full bg-[#181822] text-[#E6CA75] text-xs font-bold border border-[#D4AF37]/30 flex items-center gap-1.5">
-<i class="w-3.5 h-3.5" data-lucide="mail"></i>
-<span><span class="phw"><span class="ph">免費訂閱</span></span></span>
-</span>
-<span class="text-[11px] text-zinc-500 font-mono"><span class="phw"><span class="ph">OWNED MEDIA</span></span></span>
+<div style="flex: 1 1 440px; min-width: 0">
+<div class="f u"><label for="a6">想了多久</label><span style="display: flex; align-items: center; gap: 8px"><input class="n" id="a6" type="text" inputmode="decimal" autocomplete="off" placeholder="請填入數字" value="{{ v.a6 }}" onChange="{{ on.a6 }}"><sc-for list="{{ units }}" as="c" hint-placeholder-count="2"><button class="op sm" type="button" onClick="{{ c.pick }}" aria-pressed="{{ c.on }}">{{ c.t }}</button></sc-for></span></div>
+<div class="f"><label for="a2">需要投資金額</label><span><input class="n" id="a2" type="text" inputmode="decimal" autocomplete="off" placeholder="請填入數字" value="{{ v.a2 }}" onChange="{{ on.a2 }}"><span style="display: inline-block; width: 2.6em; text-align: right">元</span></span></div>
+<div class="f u"><label for="a3">需要時間</label><span style="display: flex; align-items: center; gap: 8px"><input class="n" id="a3" type="text" inputmode="decimal" autocomplete="off" placeholder="請填入數字" value="{{ v.a3 }}" onChange="{{ on.a3 }}"><sc-for list="{{ tunits }}" as="c" hint-placeholder-count="2"><button class="op sm" type="button" onClick="{{ c.pick }}" aria-pressed="{{ c.on }}">{{ c.t }}</button></sc-for></span></div>
+
 </div>
-<h3 class="text-2xl font-serif font-black text-white"><span class="phw">
-              <span class="ph">【幕僚觀察隨筆】</span></span><br/>
-<span class="gold-gradient-text text-lg"><span class="phw"><span class="ph">加碼贈</span><span class="ph">《職涯資產健檢 AI 提詞指令》</span></span></span>
-</h3>
-<!-- 適合對象 -->
-<div class="p-3.5 rounded-xl bg-[#171720] border border-zinc-800 space-y-1">
-<span class="text-[11px] font-bold text-[#E6CA75] font-mono tracking-wider"><span class="phw"><span class="ph">🎯 適合對象</span></span></span>
-<p class="text-xs text-zinc-300"><span class="phw"><span class="ph">渴望站在</span><span class="ph">「老闆視角與經營者格局」思考的主管、</span><span class="ph">核心專案負責人、</span><span class="ph">企劃幕僚。</span></span></p>
+<sc-if value="{{ bar.show }}" hint-placeholder-val="{{ false }}"><div class="bar"><sc-if value="{{ bar.top }}" hint-placeholder-val="{{ false }}"><span style="flex: 1 1 100%">{{ bar.top }}</span></sc-if><span>{{ bar.label }}</span><strong>{{ bar.value }}</strong></div></sc-if>
+</section></div>
+<div class="l"><section style="background: #F5EEE3; color: #2B211C">
+<div style="box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: clamp(48px, 6vw, 80px) 24px">
+<div aria-live="polite">
+<sc-if value="{{ r1.ok }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-wrap: wrap; gap: 44px clamp(40px, 7vw, 96px)">
+<div style="flex: 1 1 340px; min-width: 0">
+<p style="font-size: 21px">帳面上，你只看到</p>
+<sc-for list="{{ r1.saved }}" as="c" hint-placeholder-count="2">
+<p style="margin-top: 6px; font-size: clamp(34px, 4vw, 54px); line-height: 1.4; letter-spacing: 0"><span style="font-size: clamp(20px, 2vw, 26px); margin-right: 12px; letter-spacing: 0.04em">{{ c.a }}</span>{{ c.n }}<span style="font-size: clamp(20px, 2vw, 26px); margin-left: 10px; letter-spacing: 0.04em">{{ c.u }}</span></p>
+</sc-for>
 </div>
-<!-- 專屬 BENEFIT -->
-<div class="p-3.5 rounded-xl bg-[#171720] border border-zinc-800 space-y-1">
-<span class="text-[11px] font-bold text-[#E6CA75] font-mono tracking-wider">💎 專屬 BENEFIT</span>
-<p class="text-xs text-zinc-300"><span class="phw">
-                分享 20 年大型集團經營層第一線資源配置觀念；免費獲得獨家 AI 提詞指令，輔助盤點<span class="ph">個人籌碼。</span>
-              </span></p>
+<div style="flex: 1 1 440px; min-width: 0">
+<p style="font-size: 21px">不行動的成本，是這</p>
+<p style="margin-top: 4px; font-size: {{ r1.s }}; line-height: 1.3; letter-spacing: 0; color: #7A1F2B">{{ r1.n }}<span style="font-size: clamp(24px, 2.6vw, 34px); margin-left: 10px; letter-spacing: 0.04em">{{ r1.u }}</span></p>
+<p style="font-size: 16px; line-height: 1.7; letter-spacing: 0.04em; color: #5E4A3F">{{ r1.from }}</p>
+<div style="border-top: 1px solid #D9C6AC; margin-top: 14px"></div>
+<div style="padding: 16px 0; border-bottom: 1px solid #D9C6AC"><p style="font-size: 17px; color: #8A5427">已經失去的</p><p style="margin-top: 2px; text-wrap: balance"><span class="nw">繞的路、錯過的時機，</span><span class="nw">還有一直放在心上的內耗</span></p></div>
+<div style="padding: 16px 0; border-bottom: 1px solid #D9C6AC"><p style="font-size: 17px; color: #8A5427">原本可以得到的</p><p style="margin-top: 2px; text-wrap: balance"><span class="nw">{{ r1.since }}的改變和累積，</span><span class="nw">還有比現在更多的選擇</span></p></div>
 </div>
 </div>
-<div class="pt-2">
-<a class="w-full py-3.5 rounded-xl btn-gold font-black text-sm text-center flex items-center justify-center gap-2 shadow-md transition transform hover:scale-[1.02]" href="https://the-socialite-academy.kit.com/7b8ae564bd" rel="noopener noreferrer" target="_blank">
-<i class="w-4 h-4" data-lucide="sparkles"></i>
-<span>免費訂閱 ＆ 領取 AI 健檢指令</span>
-</a>
+<sc-if value="{{ r1.go }}" hint-placeholder-val="{{ true }}"><div style="margin-top: clamp(40px, 4.5vw, 60px)">
+<p style="font-size: 21px">如果從想的那天就開始</p>
+<div style="margin-top: 10px; display: flex; flex-wrap: wrap; gap: 14px clamp(40px, 7vw, 96px)"><sc-for list="{{ r1.go }}" as="c" hint-placeholder-count="2"><div><p style="font-size: clamp(34px, 4vw, 54px); line-height: 1.4; letter-spacing: 0; white-space: nowrap"><span style="font-size: clamp(20px, 2vw, 26px); margin-right: 12px; letter-spacing: 0.04em">{{ c.a }}</span>{{ c.n }}<span style="font-size: clamp(20px, 2vw, 26px); margin-left: 10px; letter-spacing: 0.04em">{{ c.u }}</span></p><p style="font-size: 16px; line-height: 1.7; letter-spacing: 0.04em; color: #5E4A3F">{{ c.from }}</p></div></sc-for></div>
+<p style="margin-top: 14px; font-size: clamp(21px, 2.2vw, 29px); line-height: 1.8; color: #8A5427">今天，它已經完成了。</p>
+</div></sc-if>
+</sc-if>
+</div>
+<p style="margin-top: {{ r1.mt }}; padding-top: {{ r1.pt }}; border-top: {{ r1.bt }}; font-size: clamp(22px, 2.3vw, 30px); line-height: 1.75"><span class="nw">時間與資源有限的你，</span><span class="nw">會怎麼思考優先順序？</span></p>
+</div>
+</section></div>
+<div class="d g"><section style="box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: clamp(48px, 6vw, 80px) 24px; display: flex; flex-wrap: wrap; gap: 32px clamp(40px, 7vw, 96px)">
+<div style="flex: 1 1 340px; min-width: 0">
+<p><span class="nw">其實並不是沒有時間</span><span class="nw">或是沒有預算的問題，而是</span></p>
+<h3 style="margin-top: 14px; font-size: clamp(22px, 2.2vw, 32px); line-height: 1.6; letter-spacing: 0.04em; color: #D9A05B"><span class="nw">你不知道自己</span><span class="nw">想要什麼樣的人生</span></h3>
+<h3 style="margin-top: 14px; font-size: clamp(22px, 2.2vw, 32px); line-height: 1.6; letter-spacing: 0.04em; color: #D9A05B"><span class="nw">也不知道自己擁有什麼資源、</span><span class="nw">要從哪裡開始</span></h3>
+</div>
+<div style="flex: 1 1 440px; min-width: 0">
+<p style="padding-bottom: 14px; border-bottom: 1px solid #4A5A45">請你先問自己：</p>
+<p style="padding: 22px 0; border-bottom: 1px solid #4A5A45; font-size: clamp(20px, 1.9vw, 25px); line-height: 1.7"><span class="nw">如果一年後，它還是目前的狀態，</span><span class="nw">你所失去的，能接受嗎？</span></p>
+<p style="padding: 22px 0; border-bottom: 1px solid #4A5A45; font-size: clamp(20px, 1.9vw, 25px); line-height: 1.7"><span class="nw">如果有策略、有行動，</span><span class="nw">90 天後，你會有什麼不同？</span></p>
+<p style="margin-top: 32px"><span class="nw">先盤點，排出優先順序，</span><span class="nw">才能把資歷變資產。</span></p>
+<a href="https://workshop.elites888.com/" style="display: inline-block; margin-top: 20px; padding: 11px 32px; background: #D9A05B; color: #0D2620; text-decoration: none; letter-spacing: 0.08em">給你的 90 天資歷變資產策略</a>
+<p style="margin-top: 24px; font-size: 17px"><span class="nw">還沒準備好？</span><a class="nw" href="https://the-socialite-academy.kit.com/7b8ae564bd" target="_blank" rel="noopener" style="padding: 8px 0; color: #D9A05B; text-underline-offset: 6px">先訂閱幕僚觀察隨筆</a></p>
+</div>
+</section></div>
+</sc-if>
+
+<sc-if value="{{ s2 }}" hint-placeholder-val="{{ false }}">
+<div class="d g"><section style="box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: clamp(48px, 6vw, 80px) 24px; display: flex; flex-wrap: wrap; gap: 32px clamp(40px, 7vw, 96px)">
+<div style="flex: 1 1 340px; min-width: 0">
+<h2 style="color: #D9A05B; font-size: clamp(25px, 2.6vw, 38px); line-height: 1.6; letter-spacing: 0.06em"><span class="nw">同一件事，</span><span class="nw">你又從零開始了一次。</span></h2>
+<p style="margin-top: 20px; color: #F5EEE3"><span class="nw">每週有幾小時，</span><span class="nw">花在做完就歸零的事上？</span></p>
+<p style="margin-top: 14px; color: #F5EEE3"><span class="nw">怎麼算歸零？</span><span class="nw">做完之後，</span><span class="nw">沒有留下方法、證據或信任，</span><span class="nw">就算。</span></p>
+<p style="margin-top: 14px; color: #F5EEE3"><span class="nw">填好這三格，</span><span class="nw">看看等待的代價。</span></p>
+</div>
+<div style="flex: 1 1 440px; min-width: 0">
+<div class="f n1"><label for="b2"><span class="nw">每週花在</span><span class="nw">做完就歸零的事</span></label><span><input class="n" id="b2" type="text" inputmode="decimal" autocomplete="off" placeholder="請填入數字" value="{{ v.b2 }}" onChange="{{ on.b2 }}"><span style="display: inline-block; width: 2.6em; text-align: right">小時</span></span></div>
+<div class="f"><label for="b3">你的月收入</label><span><input class="n" id="b3" type="text" inputmode="decimal" autocomplete="off" placeholder="請填入數字" value="{{ v.b3 }}" onChange="{{ on.b3 }}"><span style="display: inline-block; width: 2.6em; text-align: right">元</span></span></div>
+<div class="f n1" aria-live="polite"><span style="line-height: 1.7; flex: 1 1 0; min-width: 0">自動換算時薪<br><span style="font-size: 16px; color: #C9CFC2"><span class="nw">月收入 × 12 ÷&nbsp;</span><span class="nw">一年 2,000 工時</span></span></span><span style="flex: none; white-space: nowrap"><span style="font-size: 22px; color: #D9A05B">{{ r2.rate }}</span><span style="display: inline-block; width: 2.6em; text-align: right">元</span></span></div>
+<div role="group" aria-label="如果不做任何改變，你打算什麼時候開始？" style="padding-top: 18px"><p><span class="nw">如果不做任何改變，</span><span class="nw">你打算什麼時候開始？</span></p>
+<div class="g3"><sc-for list="{{ whens }}" as="c" hint-placeholder-count="6"><button class="op sm" type="button" onClick="{{ c.pick }}" aria-pressed="{{ c.on }}">{{ c.t }}</button></sc-for></div></div>
+</div>
+<sc-if value="{{ bar.show }}" hint-placeholder-val="{{ false }}"><div class="bar"><sc-if value="{{ bar.top }}" hint-placeholder-val="{{ false }}"><span style="flex: 1 1 100%">{{ bar.top }}</span></sc-if><span>{{ bar.label }}</span><strong>{{ bar.value }}</strong></div></sc-if>
+</section></div>
+<sc-if value="{{ r2.ok }}" hint-placeholder-val="{{ false }}"><div class="l"><section style="background: #F5EEE3; color: #2B211C">
+<div style="box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: clamp(48px, 6vw, 80px) 24px">
+<div aria-live="polite">
+<sc-if value="{{ r2.ok }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-wrap: wrap; gap: 44px clamp(40px, 7vw, 96px)">
+<div style="flex: 1 1 340px; min-width: 0">
+<p style="font-size: 21px">帳面上，你只看到</p>
+<sc-for list="{{ r2.saved }}" as="c" hint-placeholder-count="2">
+<p style="margin-top: 6px; font-size: clamp(34px, 4vw, 54px); line-height: 1.4; letter-spacing: 0"><span style="font-size: clamp(20px, 2vw, 26px); margin-right: 12px; letter-spacing: 0.04em">{{ c.a }}</span>{{ c.n }}<span style="font-size: clamp(20px, 2vw, 26px); margin-left: 10px; letter-spacing: 0.04em">{{ c.u }}</span></p>
+</sc-for>
+</div>
+<div style="flex: 1 1 440px; min-width: 0">
+<p style="font-size: 21px">{{ r2.lead }}</p>
+<p style="margin-top: 4px; font-size: {{ r2.s }}; line-height: 1.3; letter-spacing: 0; color: #7A1F2B">{{ r2.n }}<span style="font-size: clamp(24px, 2.6vw, 34px); margin-left: 10px; letter-spacing: 0.04em">{{ r2.u }}</span></p>
+<p style="font-size: 16px; line-height: 1.7; letter-spacing: 0.04em; color: #5E4A3F">{{ r2.from }}</p>
+<sc-if value="{{ r2.more }}" hint-placeholder-val="{{ false }}"><p style="margin-top: 10px; font-size: clamp(34px, 4vw, 54px); line-height: 1.4; letter-spacing: 0; color: #7A1F2B">{{ r2.more.n }}<span style="font-size: clamp(20px, 2vw, 26px); margin-left: 10px; letter-spacing: 0.04em">{{ r2.more.u }}</span></p><p style="font-size: 16px; line-height: 1.7; letter-spacing: 0.04em; color: #5E4A3F">{{ r2.more.from }}</p></sc-if>
+<div style="border-top: 1px solid #D9C6AC; margin-top: 14px"></div>
+<div style="padding: 16px 0; border-bottom: 1px solid #D9C6AC"><p style="font-size: 17px; color: #8A5427">沒有留下來的</p><p style="margin-top: 2px; text-wrap: balance"><span class="nw">方法、證據，</span><span class="nw">還有別人對你的信任</span></p></div>
+<div style="padding: 16px 0; border-bottom: 1px solid #D9C6AC"><p style="font-size: 17px; color: #8A5427">原本可以得到的</p><p style="margin-top: 2px; text-wrap: balance"><span class="nw">一套自己的做法，</span><span class="nw">還有不用每次從頭來的輕鬆</span></p></div>
 </div>
 </div>
-<!-- 資源 B：Skool 讀書會 (高門檻共學圈) -->
-<div class="rounded-2xl p-7 bg-gradient-to-b from-[#181822] via-[#13131A] to-[#0E0E12] border-2 border-[#D4AF37] flex flex-col justify-between space-y-6 shadow-2xl relative group" id="skool">
-<div class="space-y-4">
-<div class="flex items-center justify-between">
-<span class="px-3 py-1 rounded-full bg-amber-400/20 text-[#E6CA75] text-xs font-black border border-[#D4AF37]/50 flex items-center gap-1.5">
-<i class="w-3.5 h-3.5" data-lucide="lock"></i>
-<span><span class="phw"><span class="ph">工作坊完課讀者限定</span></span></span>
-</span>
-<span class="text-[11px] text-zinc-400 font-mono"><span class="phw"><span class="ph">VIP COMMUNITY</span></span></span>
-</div>
-<h3 class="text-2xl font-serif font-black text-white"><span class="phw">
-              <span class="ph">【資產升級共學群】</span></span><br/>
-<span class="gold-gradient-text text-lg"><span class="phw"><span class="ph">審核制高品質共學社群</span></span></span>
-</h3>
-<!-- 適合對象 -->
-<div class="p-3.5 rounded-xl bg-[#171720] border border-zinc-800 space-y-1">
-<span class="text-[11px] font-bold text-[#E6CA75] font-mono tracking-wider"><span class="phw"><span class="ph">🎯 適合對象</span></span></span>
-<p class="text-xs text-zinc-300"><span class="phw">
-                以新書讀者身分完成一日工作坊的學員，<span class="ph">完課後取得入群面談資格，</span><span class="ph">通過面談即可加入。</span>
-              </span></p>
-</div>
-<!-- 專屬 BENEFIT -->
-<div class="p-3.5 rounded-xl bg-[#171720] border border-zinc-800 space-y-1">
-<span class="text-[11px] font-bold text-[#E6CA75] font-mono tracking-wider">💎 專屬 BENEFIT</span>
-<p class="text-xs text-zinc-300"><span class="phw">
-                與同路夥伴交流，學習建立關係；在安全的環境中練習分享與發表；90 天內資源不限次數觀看；<span class="ph">優先受邀參與進階計畫與合作。</span>
-              </span></p>
+<sc-if value="{{ r2.go }}" hint-placeholder-val="{{ true }}"><div style="margin-top: clamp(40px, 4.5vw, 60px)">
+<p style="font-size: 21px"><span class="nw">這些時間不會出現在你的存摺上，</span><span class="nw">也沒有累積成你的資產。</span></p>
+<p style="margin-top: 14px; font-size: clamp(21px, 2.2vw, 29px); line-height: 1.8; color: #8A5427"><span class="nw">這 {{ r2.hrs }} 小時的時間價值，</span><span class="nw">原本可以用在</span><span class="nw">讓自己增值的學習或工作。</span></p>
+</div></sc-if>
+</sc-if>
 </div>
 </div>
-<div class="pt-2">
-<a class="w-full py-3.5 rounded-xl btn-gold font-black text-sm text-center flex items-center justify-center gap-2 shadow-md transition transform hover:scale-[1.02]" href="https://workshop.elites888.com/">
-<i class="w-4 h-4" data-lucide="calendar-check"></i>
-<span><span class="phw"><span class="ph">從一日工作坊開始</span> <span class="ph">｜ 了解入群資格</span></span></span>
-</a>
+</section></div></sc-if>
+<div class="d g"><section style="box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: clamp(48px, 6vw, 80px) 24px; display: flex; flex-wrap: wrap; gap: 32px clamp(40px, 7vw, 96px)">
+<div style="flex: 1 1 340px; min-width: 0">
+<p><span class="nw">其實並不是不夠努力，</span><span class="nw">也不是記性不好的問題，而是</span></p>
+<h3 style="margin-top: 14px; font-size: clamp(22px, 2.2vw, 32px); line-height: 1.6; letter-spacing: 0.04em; color: #D9A05B"><span class="nw">你不知道自己</span><span class="nw">已經有一套判斷</span></h3>
+<h3 style="margin-top: 14px; font-size: clamp(22px, 2.2vw, 32px); line-height: 1.6; letter-spacing: 0.04em; color: #D9A05B"><span class="nw">也不知道哪些經驗</span><span class="nw">值得留下來</span></h3>
+</div>
+<div style="flex: 1 1 440px; min-width: 0">
+<p style="padding-bottom: 14px; border-bottom: 1px solid #4A5A45">請你先問自己：</p>
+<p style="padding: 22px 0; border-bottom: 1px solid #4A5A45; font-size: clamp(20px, 1.9vw, 25px); line-height: 1.7"><span class="nw">如果一年後，你還在重做同一件事，</span><span class="nw">你所失去的，能接受嗎？</span></p>
+<p style="padding: 22px 0; border-bottom: 1px solid #4A5A45; font-size: clamp(20px, 1.9vw, 25px); line-height: 1.7"><span class="nw">如果經驗能留下來、重複用，</span><span class="nw">90 天後，你會有什麼不同？</span></p>
+<p style="margin-top: 32px"><span class="nw">先盤點你累積了哪些資產，</span><span class="nw">才知道什麼值得留下來。</span></p>
+<a href="https://gentle-lace-baa.notion.site/41ae68dec22f8140ae06fc1075122f2f" target="_blank" rel="noopener" style="display: inline-block; margin-top: 20px; padding: 11px 32px; background: #D9A05B; color: #0D2620; text-decoration: none; letter-spacing: 0.08em">免費做七大職涯資產健檢</a>
+<p style="margin-top: 18px; font-size: 17px"><span class="nw">如果你想從自己過去</span><span class="nw">解決問題的方式裡，</span><span class="nw">找到值得你建立的</span><span class="nw">差異化資產，</span><br><span class="nw">只要 199 元，</span><span class="nw"><a href="https://p.ecpay.com.tw/76F1641" target="_blank" rel="noopener" style="padding: 8px 0; color: #D9A05B; text-underline-offset: 6px">體驗 AI 幕僚</a>（每人一次）</span></p>
+<p style="margin-top: 24px; font-size: 17px"><span class="nw">還沒準備好？</span><a class="nw" href="https://the-socialite-academy.kit.com/7b8ae564bd" target="_blank" rel="noopener" style="padding: 8px 0; color: #D9A05B; text-underline-offset: 6px">先訂閱幕僚觀察隨筆</a></p>
+</div>
+</section></div>
+</sc-if>
+
+<sc-if value="{{ s3 }}" hint-placeholder-val="{{ false }}">
+<div class="d g"><section style="box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: clamp(48px, 6vw, 80px) 24px; display: flex; flex-wrap: wrap; gap: 32px clamp(40px, 7vw, 96px)">
+<div style="flex: 1 1 340px; min-width: 0">
+<h2 style="color: #D9A05B; font-size: clamp(25px, 2.6vw, 38px); line-height: 1.6; letter-spacing: 0.06em"><span class="nw">補救，</span><span class="nw">是在跟運氣對賭。</span></h2>
+<p style="margin-top: 20px; color: #F5EEE3"><span class="nw">等警報響了才處理，</span><span class="nw">付出的往往更多。</span></p>
+<p style="margin-top: 14px; color: #F5EEE3"><span class="nw">你想先為自己</span><span class="nw">準備哪一件事？</span></p>
+</div>
+<div style="flex: 1 1 440px; min-width: 0">
+<div role="group" aria-label="選擇你想先準備的事" style="display: grid; gap: 10px; margin-bottom: 14px"><sc-for list="{{ paths }}" as="c" hint-placeholder-count="2"><button class="op" type="button" onClick="{{ c.pick }}" aria-pressed="{{ c.on }}" style="padding: 12px 18px; line-height: 1.7">{{ c.t }}<br><span style="font-size: 16px">{{ c.sub }}</span></button></sc-for></div>
+<sc-if value="{{ pa }}" hint-placeholder-val="{{ false }}"><div class="f"><label for="e1">你的月收入</label><span><input class="n" id="e1" type="text" inputmode="decimal" autocomplete="off" placeholder="請填入數字" value="{{ v.e1 }}" onChange="{{ on.e1 }}"><span style="display: inline-block; width: 2.6em; text-align: right">元</span></span></div>
+<div class="f n1"><label for="e2"><span class="nw">收入突然中斷，</span><span class="nw">要多久才能接上</span></label><span><input class="n" id="e2" type="text" inputmode="decimal" autocomplete="off" placeholder="請填入數字" value="{{ v.e2 }}" onChange="{{ on.e2 }}"><span style="display: inline-block; width: 2.6em; text-align: right">個月</span></span></div>
+</sc-if>
+<sc-if value="{{ pb }}" hint-placeholder-val="{{ false }}"><div class="f"><label for="d1">一年大約生病</label><span><input class="n" id="d1" type="text" inputmode="decimal" autocomplete="off" placeholder="請填入數字" value="{{ v.d1 }}" onChange="{{ on.d1 }}"><span style="display: inline-block; width: 2.6em; text-align: right">次</span></span></div>
+<div class="f"><label for="d2">每次看診花費</label><span><input class="n" id="d2" type="text" inputmode="decimal" autocomplete="off" placeholder="請填入數字" value="{{ v.d2 }}" onChange="{{ on.d2 }}"><span style="display: inline-block; width: 2.6em; text-align: right">元</span></span></div>
+<div class="f"><label for="d3">每次需要休息</label><span><input class="n" id="d3" type="text" inputmode="decimal" autocomplete="off" placeholder="請填入數字" value="{{ v.d3 }}" onChange="{{ on.d3 }}"><span style="display: inline-block; width: 2.6em; text-align: right">天</span></span></div>
+</sc-if>
+</div>
+<sc-if value="{{ bar.show }}" hint-placeholder-val="{{ false }}"><div class="bar"><sc-if value="{{ bar.top }}" hint-placeholder-val="{{ false }}"><span style="flex: 1 1 100%">{{ bar.top }}</span></sc-if><span>{{ bar.label }}</span><strong>{{ bar.value }}</strong></div></sc-if>
+</section></div>
+<sc-if value="{{ r3.ok }}" hint-placeholder-val="{{ false }}"><div class="l"><section style="background: #F5EEE3; color: #2B211C">
+<div style="box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: clamp(48px, 6vw, 80px) 24px">
+<div aria-live="polite">
+<sc-if value="{{ r3.ok }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-wrap: wrap; gap: 44px clamp(40px, 7vw, 96px)">
+<div style="flex: 1 1 340px; min-width: 0">
+<p style="font-size: 21px">帳面上，你只看到</p>
+<sc-for list="{{ r3.saved }}" as="c" hint-placeholder-count="2">
+<p style="margin-top: 6px; font-size: clamp(34px, 4vw, 54px); line-height: 1.4; letter-spacing: 0"><span style="font-size: clamp(20px, 2vw, 26px); margin-right: 12px; letter-spacing: 0.04em">{{ c.a }}</span>{{ c.n }}<span style="font-size: clamp(20px, 2vw, 26px); margin-left: 10px; letter-spacing: 0.04em">{{ c.u }}</span></p>
+</sc-for>
+</div>
+<div style="flex: 1 1 440px; min-width: 0">
+<p style="font-size: 21px">{{ r3.lead }}</p>
+<p style="margin-top: 4px; font-size: {{ r3.s }}; line-height: 1.3; letter-spacing: 0; color: #7A1F2B">{{ r3.n }}<span style="font-size: clamp(24px, 2.6vw, 34px); margin-left: 10px; letter-spacing: 0.04em">{{ r3.u }}</span></p>
+<p style="font-size: 16px; line-height: 1.7; letter-spacing: 0.04em; color: #5E4A3F">{{ r3.from }}</p>
+<sc-if value="{{ r3.more }}" hint-placeholder-val="{{ false }}"><p style="margin-top: 10px; font-size: clamp(34px, 4vw, 54px); line-height: 1.4; letter-spacing: 0; color: #7A1F2B">{{ r3.more.n }}<span style="font-size: clamp(20px, 2vw, 26px); margin-left: 10px; letter-spacing: 0.04em">{{ r3.more.u }}</span></p><p style="font-size: 16px; line-height: 1.7; letter-spacing: 0.04em; color: #5E4A3F">{{ r3.more.from }}</p></sc-if>
+<div style="border-top: 1px solid #D9C6AC; margin-top: 14px"></div>
+<sc-if value="{{ pa }}" hint-placeholder-val="{{ false }}"><div style="padding: 16px 0; border-bottom: 1px solid #D9C6AC"><p style="font-size: 17px; color: #8A5427">到時候會失去的</p><p style="margin-top: 2px; text-wrap: balance"><span class="nw">慢慢選擇的時間，</span><span class="nw">還有談條件的底氣</span></p></div>
+<div style="padding: 16px 0; border-bottom: 1px solid #D9C6AC"><p style="font-size: 17px; color: #8A5427">原本可以得到的</p><p style="margin-top: 2px; text-wrap: balance"><span class="nw">職稱以外的價值，</span><span class="nw">還有自己決定下一步的自由</span></p></div>
+</sc-if>
+<sc-if value="{{ pb }}" hint-placeholder-val="{{ false }}"><div style="padding: 16px 0; border-bottom: 1px solid #D9C6AC"><p style="font-size: 17px; color: #8A5427">已經失去的</p><p style="margin-top: 2px; text-wrap: balance"><span class="nw">延後的工作、取消的計畫，</span><span class="nw">還有家人照顧你的時間</span></p></div>
+<div style="padding: 16px 0; border-bottom: 1px solid #D9C6AC"><p style="font-size: 17px; color: #8A5427">原本可以得到的</p><p style="margin-top: 2px; text-wrap: balance"><span class="nw">有精神的每一天，</span><span class="nw">還有陪伴家人的餘裕</span></p></div>
+</sc-if>
 </div>
 </div>
-<!-- 資源 C：YouTube 官方頻道 -->
-<div class="rounded-2xl p-7 bg-[#121217] border border-[#D4AF37]/35 hover:border-[#D4AF37]/80 transition flex flex-col justify-between space-y-6 shadow-xl relative group">
-<div class="space-y-4">
-<div class="flex items-center justify-between">
-<span class="px-3 py-1 rounded-full bg-[#181822] text-[#E6CA75] text-xs font-bold border border-[#D4AF37]/30 flex items-center gap-1.5">
-<i class="w-3.5 h-3.5 text-rose-400" data-lucide="video"></i>
-<span><span class="phw"><span class="ph">影音解說</span> <span class="ph">｜ 隨選隨學</span></span></span>
-</span>
-<span class="text-[11px] text-zinc-500 font-mono"><span class="phw"><span class="ph">YOUTUBE</span></span></span>
+<sc-if value="{{ r3.go }}" hint-placeholder-val="{{ true }}"><sc-if value="{{ pa }}" hint-placeholder-val="{{ false }}"><div style="margin-top: clamp(40px, 4.5vw, 60px)">
+<p style="font-size: 21px"><span class="nw">第二條曲線，</span><span class="nw">要在第一條還往上的時候開始。</span></p>
+<p style="margin-top: 14px; font-size: clamp(21px, 2.2vw, 29px); line-height: 1.8; color: #8A5427"><span class="nw">現在有收入、有位置，</span><span class="nw">就是最好的準備時間。</span></p>
+</div></sc-if>
+<sc-if value="{{ pb }}" hint-placeholder-val="{{ false }}"><div style="margin-top: clamp(40px, 4.5vw, 60px)">
+<p style="font-size: 21px"><span class="nw">存款、健康報告、體重、</span><span class="nw">業績、考績、人際關係，</span><br><span class="nw">所有的數字，都只是結果。</span></p>
+<p style="margin-top: 14px; font-size: clamp(21px, 2.2vw, 29px); line-height: 1.8; color: #8A5427"><span class="nw">找到源頭，</span><span class="nw">才能真正改變結果。</span></p>
+</div></sc-if></sc-if>
+</sc-if>
 </div>
-<h3 class="text-2xl font-serif font-black text-white"><span class="phw">
-              【Ginger Lin 官方影音頻道】</span><br/>
-<span class="gold-gradient-text text-lg"><span class="phw"><span class="ph">動態視覺 × 實戰分享</span></span></span>
-</h3>
-<!-- 適合對象 -->
-<div class="p-3.5 rounded-xl bg-[#171720] border border-zinc-800 space-y-1">
-<span class="text-[11px] font-bold text-[#E6CA75] font-mono tracking-wider"><span class="phw"><span class="ph">🎯 適合對象</span></span></span>
-<p class="text-xs text-zinc-300"><span class="phw"><span class="ph">習慣視覺化學習、</span><span class="ph">希望利用零碎時間，</span><span class="ph">快速吸收商業決策概念的現代工作者。</span></span></p>
+
 </div>
-<!-- 專屬 BENEFIT -->
-<div class="p-3.5 rounded-xl bg-[#171720] border border-zinc-800 space-y-1">
-<span class="text-[11px] font-bold text-[#E6CA75] font-mono tracking-wider">💎 專屬 BENEFIT</span>
-<p class="text-xs text-zinc-300"><span class="phw">
-                看見訪談來賓真實神態與互動火花；搭配視覺圖解與重點字卡，提升結構化吸收效率；可不限時間重複觀看與<span class="ph">團隊研討。</span>
-              </span></p>
+</section></div></sc-if>
+<sc-if value="{{ pa }}" hint-placeholder-val="{{ false }}"><div class="d g"><section style="box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: clamp(48px, 6vw, 80px) 24px; display: flex; flex-wrap: wrap; gap: 32px clamp(40px, 7vw, 96px)">
+<div style="flex: 1 1 340px; min-width: 0">
+<p><span class="nw">其實並不是能力不夠，</span><span class="nw">也不是年紀的問題，而是</span></p>
+<h3 style="margin-top: 14px; font-size: clamp(22px, 2.2vw, 32px); line-height: 1.6; letter-spacing: 0.04em; color: #D9A05B"><span class="nw">你不知道拿掉職稱，</span><span class="nw">自己還有什麼價值</span></h3>
+<h3 style="margin-top: 14px; font-size: clamp(22px, 2.2vw, 32px); line-height: 1.6; letter-spacing: 0.04em; color: #D9A05B"><span class="nw">也不知道下一步</span><span class="nw">該從哪裡佈局</span></h3>
 </div>
+<div style="flex: 1 1 440px; min-width: 0">
+<p style="padding-bottom: 14px; border-bottom: 1px solid #4A5A45">請你先問自己：</p>
+<p style="padding: 22px 0; border-bottom: 1px solid #4A5A45; font-size: clamp(20px, 1.9vw, 25px); line-height: 1.7"><span class="nw">如果一年後，職稱不在了，</span><span class="nw">別人還會為了什麼找你？</span></p>
+<p style="padding: 22px 0; border-bottom: 1px solid #4A5A45; font-size: clamp(20px, 1.9vw, 25px); line-height: 1.7"><span class="nw">如果有策略、有行動，</span><span class="nw">90 天後，你會有什麼不同？</span></p>
+<p style="margin-top: 32px"><span class="nw">先盤點，排出優先順序，</span><span class="nw">才能把資歷變資產。</span></p>
+<a href="https://workshop.elites888.com/" target="_blank" rel="noopener" style="display: inline-block; margin-top: 20px; padding: 11px 32px; background: #D9A05B; color: #0D2620; text-decoration: none; letter-spacing: 0.08em">給你的 90 天資歷變資產策略</a>
+<p style="margin-top: 24px; font-size: 17px"><span class="nw">還沒準備好？</span><a class="nw" href="https://the-socialite-academy.kit.com/7b8ae564bd" target="_blank" rel="noopener" style="padding: 8px 0; color: #D9A05B; text-underline-offset: 6px">先訂閱幕僚觀察隨筆</a></p>
 </div>
-<div class="pt-2">
-<a class="w-full py-3.5 px-4 rounded-xl bg-[#181822] hover:bg-[#222230] border border-[#D4AF37]/40 hover:border-[#D4AF37] text-white font-bold text-sm flex items-center justify-center gap-2 transition" href="https://www.youtube.com/@gingerlin8568" rel="noopener noreferrer" target="_blank">
-<i class="w-4 h-4 text-[#E6CA75]" data-lucide="play-circle"></i>
-<span>前往 YouTube 訂閱精華頻道</span>
-</a>
+</section></div></sc-if>
+<sc-if value="{{ pb }}" hint-placeholder-val="{{ false }}"><div class="d g"><section style="box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: clamp(48px, 6vw, 80px) 24px; display: flex; flex-wrap: wrap; gap: 32px clamp(40px, 7vw, 96px)">
+<div style="flex: 1 1 340px; min-width: 0">
+<p><span class="nw">其實並不是運氣不好，</span><span class="nw">也不是沒有時間的問題，而是</span></p>
+<h3 style="margin-top: 14px; font-size: clamp(22px, 2.2vw, 32px); line-height: 1.6; letter-spacing: 0.04em; color: #D9A05B"><span class="nw">你不知道自己</span><span class="nw">平常的狀態</span></h3>
+<h3 style="margin-top: 14px; font-size: clamp(22px, 2.2vw, 32px); line-height: 1.6; letter-spacing: 0.04em; color: #D9A05B"><span class="nw">也不知道該從哪裡</span><span class="nw">開始調整</span></h3>
 </div>
+<div style="flex: 1 1 440px; min-width: 0">
+<p style="padding-bottom: 14px; border-bottom: 1px solid #4A5A45">請你先問自己：</p>
+<p style="padding: 22px 0; border-bottom: 1px solid #4A5A45; font-size: clamp(20px, 1.9vw, 25px); line-height: 1.7"><span class="nw">如果一年後，你還在等警報響，</span><span class="nw">你所失去的，能接受嗎？</span></p>
+<p style="padding: 22px 0; border-bottom: 1px solid #4A5A45; font-size: clamp(20px, 1.9vw, 25px); line-height: 1.7"><span class="nw">如果有數據、有行動，</span><span class="nw">90 天後，你會有什麼不同？</span></p>
+<p style="margin-top: 32px"><span class="nw">先知道自己的狀態，</span><span class="nw">才能提早準備。</span></p>
+<a href="https://calendly.com/urcareer101/clone-3" target="_blank" rel="noopener" style="display: inline-block; margin-top: 20px; padding: 11px 32px; background: #D9A05B; color: #0D2620; text-decoration: none; letter-spacing: 0.08em">預約居家平衡測試</a>
+<p style="margin-top: 18px; font-size: 16px">從脂肪酸比例，看見自己平常的飲食狀態，作為調整生理資產的參考之一。本測試不是疾病診斷，也不能預防或治療疾病。Ginger 為產品合作夥伴。</p>
+<p style="margin-top: 24px; font-size: 17px"><span class="nw">還沒準備好？</span><a class="nw" href="https://the-socialite-academy.kit.com/7b8ae564bd" target="_blank" rel="noopener" style="padding: 8px 0; color: #D9A05B; text-underline-offset: 6px">先訂閱幕僚觀察隨筆</a></p>
 </div>
-<!-- 資源 D：Podcast 隨選播客 -->
-<div class="rounded-2xl p-7 bg-[#121217] border border-[#D4AF37]/35 hover:border-[#D4AF37]/80 transition flex flex-col justify-between space-y-6 shadow-xl relative group">
-<div class="space-y-4">
-<div class="flex items-center justify-between">
-<span class="px-3 py-1 rounded-full bg-[#181822] text-[#E6CA75] text-xs font-bold border border-[#D4AF37]/30 flex items-center gap-1.5">
-<i class="w-3.5 h-3.5 text-amber-400" data-lucide="mic"></i>
-<span><span class="phw"><span class="ph">聲音陪伴</span> <span class="ph">｜ 通勤首選</span></span></span>
-</span>
-<span class="text-[11px] text-zinc-500 font-mono"><span class="phw"><span class="ph">PODCAST</span></span></span>
+</section></div></sc-if>
+</sc-if>
+
+</main>
+
+<footer style="background: #F5EEE3; color: #2B211C; font-size: 16px">
+<div style="box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: 40px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 48px">
+<div><p>© 2026 Ginger Lin 林逸蓁｜職感菁英學院</p>
+<p>本資源由「職感菁英學院」所有</p>
+<p>Line 客服：<a href="https://line.me/R/ti/p/@elites888" target="_blank" rel="noopener" style="display: inline-block; padding: 6px 0; color: #8A5427; text-underline-offset: 5px">@elites888</a></p></div>
+<p style="max-width: 32em">結果只依你填的數字估算，內容不會儲存，也不會傳送出去。</p>
 </div>
-<h3 class="text-2xl font-serif font-black text-white"><span class="phw">
-              <span class="ph">【職感聊天室 隨身播客】</span></span><br/>
-<span class="gold-gradient-text text-lg"><span class="phw"><span class="ph">經營洞察 × 深度聚焦</span></span></span>
-</h3>
-<!-- 適合對象 -->
-<div class="p-3.5 rounded-xl bg-[#171720] border border-zinc-800 space-y-1">
-<span class="text-[11px] font-bold text-[#E6CA75] font-mono tracking-wider"><span class="phw"><span class="ph">🎯 適合對象</span></span></span>
-<p class="text-xs text-zinc-300"><span class="phw"><span class="ph">通勤族、</span><span class="ph">開車族、</span><span class="ph">運動中熱愛聽音訊的菁英與工作者。</span></span></p>
-</div>
-<!-- 專屬 BENEFIT -->
-<div class="p-3.5 rounded-xl bg-[#171720] border border-zinc-800 space-y-1">
-<span class="text-[11px] font-bold text-[#E6CA75] font-mono tracking-wider">💎 專屬 BENEFIT</span>
-<p class="text-xs text-zinc-300"><span class="phw">
-                解放雙手與雙眼，通勤、開車、運動中無負擔隨行聆聽；沉浸式聲音陪伴，深度聚焦經營思維對話，把零碎工時轉化為<span class="ph">成長複利。</span>
-              </span></p>
-</div>
-</div>
-<div class="pt-2">
-<a class="w-full py-3.5 px-4 rounded-xl bg-[#181822] hover:bg-[#222230] border border-[#D4AF37]/40 hover:border-[#D4AF37] text-white font-bold text-sm flex items-center justify-center gap-2 transition" href="https://open.spotify.com/show/7EKQQERlSVzEewlJ3zWlLt" rel="noopener noreferrer" target="_blank">
-<i class="w-4 h-4 text-[#E6CA75]" data-lucide="headphones"></i>
-<span><span class="phw"><span class="ph">Spotify 免費收聽</span></span></span>
-</a>
-</div>
-</div>
-</div>
-</div>
-</section>
-<footer class="py-12 px-4 sm:px-8 bg-[#040405] border-t border-zinc-900 text-center text-xs text-zinc-500 space-y-4">
-<div class="flex items-center justify-center gap-2">
-<img alt="職感菁英學院" class="h-6 w-6 object-contain" src="logo.png"/>
-<span class="font-serif font-black gold-gradient-text text-sm tracking-wider">職感菁英學院 THE ELITE ACADEMY</span>
-</div>
-<div class="pt-1 flex items-center justify-center gap-2 text-xs">
-<span class="text-zinc-400"><span class="phw"><span class="ph">官方 LINE@ 帳號：</span></span></span>
-<a class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#181820] border border-[#D4AF37]/40 text-[#E6CA75] hover:text-white hover:border-[#D4AF37] font-mono font-bold transition" href="https://line.me/R/ti/p/@elites888" rel="noopener noreferrer" target="_blank">
-<span><span class="phw"><span class="ph">@elites888</span></span></span>
-<i class="w-3 h-3 text-[#E6CA75]" data-lucide="external-link"></i>
-</a>
-</div>
-<p class="pt-2"><span class="phw">© 2026 Ginger 林逸蓁. All rights <span class="ph">reserved.</span></span></p>
 </footer>
-<script>
-    try { lucide.createIcons(); } catch (e) {}
-    (function () {
-      var fmt = function (n) { return Math.round(n).toLocaleString('zh-TW'); };
-      var HOURS_YEAR = 2000, HOURS_MONTH = HOURS_YEAR / 12;
-      var salary = document.getElementById('salary'), idealR = document.getElementById('ideal'), idealN = document.getElementById('idealN');
-      var lossWrap = document.getElementById('lossWrap');
-      var unit = 'month', months = 12, never = false, idealTouched = false;
-      function segN(t) { return '<span class="inline-block whitespace-nowrap">' + t + '</span>'; }
-    function seg(t) { return '<span class="inline-block whitespace-nowrap mr-1">' + t + '</span>'; }
-      function span(m) { return m % 12 === 0 ? (m / 12) + ' 年' : m + ' 個月'; }
-      function fitLoss() {
-        var size = window.innerWidth >= 1024 ? 60 : window.innerWidth >= 640 ? 52 : 44;
-        lossWrap.style.fontSize = size + 'px';
-        while (lossWrap.scrollWidth > lossWrap.clientWidth + 1 && size > 24) { size -= 2; lossWrap.style.fontSize = size + 'px'; }
+</div>
+</template><div id="app"></div><script>!function(n){"function"==typeof define&&define.amd?define(n):n()}(function(){var n,t,e,i,r,o,f,u,c,a,s,h,l,p,y,d,v,_="http://www.w3.org/2000/svg",w="http://www.w3.org/1999/xhtml",m=null,g=void 0,b={},k=[],x=/acit|ex(?:s|g|n|p|$)|rph|grid|ows|mnc|ntw|ine[ch]|zoo|^ord|itera/i,C=Array.isArray;function M(n,t){for(var e in t)n[e]=t[e];return n}function S(n){n&&n.parentNode&&n.parentNode.removeChild(n)}function $(t,e,i){var r,o,f,u={};for(f in e)"key"==f?r=e[f]:"ref"==f?o=e[f]:u[f]=e[f];if(arguments.length>2&&(u.children=arguments.length>3?n.call(arguments,2):i),"function"==typeof t&&t.defaultProps!=m)for(f in t.defaultProps)u[f]===g&&(u[f]=t.defaultProps[f]);return A(t,u,r,o,m)}function A(n,i,r,o,f){var u={type:n,props:i,key:r,ref:o,__k:m,__:m,__b:0,__e:m,__c:m,constructor:g,__v:f==m?++e:f,__i:-1,__u:0};return f==m&&t.vnode!=m&&t.vnode(u),u}function I(n){return n.children}function P(n,t){this.props=n,this.context=t}function E(n,t){if(t==m)return n.__?E(n.__,n.__i+1):m;for(var e;t<n.__k.length;t++)if((e=n.__k[t])!=m&&e.__e!=m)return e.__e;return"function"==typeof n.type?E(n):m}function F(n){if(n.__P&&n.__d){var e=n.__v,i=e.__e,r=[],o=[],f=M({},e);f.__v=e.__v+1,t.vnode&&t.vnode(f),B(n.__P,f,e,n.__n,n.__P.namespaceURI,32&e.__u?[i]:m,r,i==m?E(e):i,!!(32&e.__u),o),f.__v=e.__v,f.__.__k[f.__i]=f,G(r,f,o),e.__e=e.__=null,f.__e!=i&&H(f)}}function H(n){if((n=n.__)!=m&&n.__c!=m)return n.__e=n.__c.base=m,n.__k.some(function(t){if(t!=m&&t.__e!=m)return n.__e=n.__c.base=t.__e}),H(n)}function L(n){(!n.__d&&(n.__d=!0)&&r.push(n)&&!T.__r++||o!=t.debounceRendering)&&((o=t.debounceRendering)||f)(T)}function T(){try{for(var n,t=1;r.length;)r.length>t&&r.sort(u),n=r.shift(),t=r.length,F(n)}finally{r.length=T.__r=0}}function j(n,t,e,i,r,o,f,u,c,a,s){var h,l,p,y,d,v,_=i&&i.__k||k,w=t.length;for(c=O(e,t,_,c,w),h=0;h<w;h++)(p=e.__k[h])!=m&&(l=-1!=p.__i&&_[p.__i]||b,p.__i=h,v=B(n,p,l,r,o,f,u,c,a,s),y=p.__e,p.ref&&l.ref!=p.ref&&(l.ref&&Q(l.ref,m,p),s.push(p.ref,p.__c||y,p)),d==m&&y!=m&&(d=y),4&p.__u?(c=V(p,c,n),l.__e&&(l.__e=m)):"function"==typeof p.type&&v!==g?c=v:y&&(c=y.nextSibling),p.__u&=-7);return e.__e=d,c}function O(n,t,e,i,r){var o,f,u,c,a,s=e.length,h=s,l=0;for(n.__k=new Array(r),o=0;o<r;o++)(f=t[o])!=m&&"boolean"!=typeof f&&"function"!=typeof f?("string"==typeof f||"number"==typeof f||"bigint"==typeof f||f.constructor==String?f=n.__k[o]=A(m,f,m,m,m):C(f)?f=n.__k[o]=A(I,{children:f},m,m,m):f.constructor===g&&f.__b>0?f=n.__k[o]=A(f.type,f.props,f.key,f.ref?f.ref:m,f.__v):n.__k[o]=f,c=o+l,f.__=n,f.__b=n.__b+1,a=f.__i=z(f,e,c,h),u=m,-1!=a&&(h--,(u=e[a])&&(u.__u|=2)),u==m||u.__v==m?(-1==a&&(r>s?l--:r<s&&l++),"function"!=typeof f.type&&(f.__u|=4)):a!=c&&(a==c-1?l--:a==c+1?l++:(a>c?l--:l++,f.__u|=4))):n.__k[o]=m;if(h)for(o=0;o<s;o++)(u=e[o])!=m&&0==(2&u.__u)&&(u.__e==i&&(i=E(u)),U(u,u));return i}function V(n,t,e){var i,r;if("function"==typeof n.type){for(i=n.__k,r=0;i&&r<i.length;r++)i[r]&&(i[r].__=n,t=V(i[r],t,e));return t}n.__e!=t&&(t&&n.type&&!t.parentNode&&(t=E(n)),t=e.insertBefore(n.__e,t||m));do{t=t&&t.nextSibling}while(t!=m&&8==t.nodeType);return t}function z(n,t,e,i){var r,o,f,u=n.key,c=n.type,a=t[e],s=a!=m&&0==(2&a.__u);if(a===m&&null==u||s&&u==a.key&&c==a.type)return e;if(i>(s?1:0))for(r=e-1,o=e+1;r>=0||o<t.length;)if((a=t[f=r>=0?r--:o++])!=m&&0==(2&a.__u)&&u==a.key&&c==a.type)return f;return-1}function N(n,t,e){"-"==t[0]?n.setProperty(t,e==m?"":e):n[t]=e==m?"":"number"!=typeof e||x.test(t)?e:e+"px"}function R(n,t,e,i,r){var o,f;n:if("style"==t)if("string"==typeof e)n.style.cssText=e;else{if("string"==typeof i&&(n.style.cssText=i=""),i)for(t in i)e&&t in e||N(n.style,t,"");if(e)for(t in e)i&&e[t]==i[t]||N(n.style,t,e[t])}else if("o"==t[0]&&"n"==t[1])o=t!=(t=t.replace(h,"$1")),f=t.toLowerCase(),t=f in n||"onFocusOut"==t||"onFocusIn"==t?f.slice(2):t.slice(2),n.l||(n.l={}),n.l[t+o]=e,e?i?e[s]=i[s]:(e[s]=l,n.addEventListener(t,o?y:p,o)):n.removeEventListener(t,o?y:p,o);else{if(r==_)t=t.replace(/xlink(H|:h)/,"h").replace(/sName$/,"s");else if("width"!=t&&"height"!=t&&"href"!=t&&"list"!=t&&"form"!=t&&"tabIndex"!=t&&"download"!=t&&"rowSpan"!=t&&"colSpan"!=t&&"role"!=t&&"popover"!=t&&t in n)try{n[t]=e==m?"":e;break n}catch(n){}"function"==typeof e||(e==m||!1===e&&"-"!=t[4]?n.removeAttribute(t):n.setAttribute(t,"popover"==t&&1==e?"":e))}}function q(n){return function(e){if(this.l){var i=this.l[e.type+n];if(e[a]==m)e[a]=l++;else if(e[a]<i[s])return;return i(t.event?t.event(e):e)}}}function B(n,e,i,r,o,f,u,c,a,s){var h,l,p,y,d,v,_,w,b,x,$,A,F,H,L,T,O=e.type;if(e.constructor!==g)return m;128&i.__u&&(a=!!(32&i.__u),f=[c=e.__e=i.__e]),(h=t.__b)&&h(e);n:if("function"==typeof O){l=u.length;try{if(b=e.props,x=O.prototype&&O.prototype.render,$=(h=O.contextType)&&r[h.__c],A=h?$?$.props.value:h.__:r,i.__c?w=(p=e.__c=i.__c).__=p.__E:(x?e.__c=p=new O(b,A):(e.__c=p=new P(b,A),p.constructor=O,p.render=W),$&&$.sub(p),p.state||(p.state={}),p.__n=r,y=p.__d=!0,p.__h=[],p._sb=[]),x&&p.__s==m&&(p.__s=p.state),x&&O.getDerivedStateFromProps!=m&&(p.__s==p.state&&(p.__s=M({},p.__s)),M(p.__s,O.getDerivedStateFromProps(b,p.__s))),d=p.props,v=p.state,p.__v=e,y)x&&O.getDerivedStateFromProps==m&&p.componentWillMount!=m&&p.componentWillMount(),x&&p.componentDidMount!=m&&p.__h.push(p.componentDidMount);else{if(x&&O.getDerivedStateFromProps==m&&b!==d&&p.componentWillReceiveProps!=m&&p.componentWillReceiveProps(b,A),e.__v==i.__v||!p.__e&&p.shouldComponentUpdate!=m&&!1===p.shouldComponentUpdate(b,p.__s,A)){e.__v!=i.__v&&(p.props=b,p.state=p.__s,p.__d=!1),e.__e=i.__e,e.__k=i.__k,e.__k.some(function(n){n&&(n.__=e)}),k.push.apply(p.__h,p._sb),p._sb=[],p.__h.length&&u.push(p),c=E(i);break n}p.componentWillUpdate!=m&&p.componentWillUpdate(b,p.__s,A),x&&p.componentDidUpdate!=m&&p.__h.push(function(){p.componentDidUpdate(d,v,_)})}if(p.context=A,p.props=b,p.__P=n,p.__e=!1,F=t.__r,H=0,x)p.state=p.__s,p.__d=!1,F&&F(e),h=p.render(p.props,p.state,p.context),k.push.apply(p.__h,p._sb),p._sb=[];else do{p.__d=!1,F&&F(e),h=p.render(p.props,p.state,p.context),p.state=p.__s}while(p.__d&&++H<25);p.state=p.__s,p.getChildContext!=m&&(r=M(M({},r),p.getChildContext())),x&&!y&&p.getSnapshotBeforeUpdate!=m&&(_=p.getSnapshotBeforeUpdate(d,v)),L=h!=m&&h.type===I&&h.key==m?J(h.props.children):h,c=j(n,C(L)?L:[L],e,i,r,o,f,u,c,a,s),p.base=e.__e,e.__u&=-161,p.__h.length&&u.push(p),w&&(p.__E=p.__=m)}catch(n){if(u.length=l,e.__v=m,a||f!=m){if(n.then){for(e.__u|=a?160:128;c&&8==c.nodeType&&c.nextSibling;)c=c.nextSibling;f!=m&&(f[f.indexOf(c)]=m),e.__e=c}else if(f!=m)for(T=f.length;T--;)S(f[T])}else e.__e=i.__e;e.__k==m&&(e.__k=i.__k||[]),n.then||D(e),t.__e(n,e,i)}}else f==m&&e.__v==i.__v?(e.__k=i.__k,e.__e=i.__e):c=e.__e=K(i.__e,e,i,r,o,f,u,a,s);return(h=t.diffed)&&h(e),128&e.__u?void 0:c}function D(n){n&&(n.__c&&(n.__c.__e=!0),n.__k&&n.__k.some(D))}function G(n,e,i){for(var r=0;r<i.length;r++)Q(i[r],i[++r],i[++r]);t.__c&&t.__c(e,n),n.some(function(e){try{n=e.__h,e.__h=[],n.some(function(n){n.call(e)})}catch(n){t.__e(n,e.__v)}})}function J(n){return"object"!=typeof n||n==m||n.__b>0?n:C(n)?n.map(J):n.constructor!==g?null:M({},n)}function K(e,i,r,o,f,u,c,a,s){var h,l,p,y,d,v,k,x=r.props||b,M=i.props,$=i.type;if("svg"==$?f=_:"math"==$?f="http://www.w3.org/1998/Math/MathML":f||(f=w),u!=m)for(h=0;h<u.length;h++)if((d=u[h])&&"setAttribute"in d==!!$&&($?d.localName==$:3==d.nodeType)){e=d,u[h]=m;break}if(e==m){if($==m)return document.createTextNode(M);e=document.createElementNS(f,$,M.is&&M),a&&(t.__m&&t.__m(i,u),a=!1),u=m}if($==m)x===M||a&&e.data==M||(e.data=M);else{if(u="textarea"==$&&M.defaultValue!=m?m:u&&n.call(e.childNodes),!a&&u!=m)for(x={},h=0;h<e.attributes.length;h++)x[(d=e.attributes[h]).name]=d.value;for(h in x)d=x[h],"dangerouslySetInnerHTML"==h?p=d:"children"==h||h in M||"value"==h&&"defaultValue"in M||"checked"==h&&"defaultChecked"in M||R(e,h,m,d,f);for(h in M)d=M[h],"children"==h?y=d:"dangerouslySetInnerHTML"==h?l=d:"value"==h?v=d:"checked"==h?k=d:a&&"function"!=typeof d||x[h]===d||R(e,h,d,x[h],f);if(l)a||p&&(l.__html==p.__html||l.__html==e.innerHTML)||(e.innerHTML=l.__html),i.__k=[];else if(p&&(e.innerHTML=""),j("template"==i.type?e.content:e,C(y)?y:[y],i,r,o,"foreignObject"==$?w:f,u,c,u?u[0]:r.__k&&E(r,0),a,s),u!=m)for(h=u.length;h--;)S(u[h]);a&&"textarea"!=$||(h="value","progress"==$&&v==m?e.removeAttribute("value"):v!=g&&(v!==e[h]||"progress"==$&&!v||"option"==$&&v!=x[h])&&R(e,h,v,x[h],f),h="checked",k!=g&&k!=e[h]&&R(e,h,k,x[h],f))}return e}function Q(n,e,i){try{if("function"==typeof n){var r="function"==typeof n.__u;r&&n.__u(),r&&e==m||(n.__u=n(e))}else n.current=e}catch(n){t.__e(n,i)}}function U(n,e,i){var r,o;if(t.unmount&&t.unmount(n),(r=n.ref)&&(r.current&&r.current!=n.__e||Q(r,m,e)),(r=n.__c)!=m){if(r.componentWillUnmount)try{r.componentWillUnmount()}catch(n){t.__e(n,e)}r.base=r.__P=r.__n=m}if(r=n.__k)for(o=0;o<r.length;o++)r[o]&&U(r[o],e,i||"function"!=typeof n.type);i||S(n.__e),n.__c=n.__=n.__e=g}function W(n,t,e){return this.constructor(n,e)}function X(e,i,r){var o,f,u,c;i==document&&(i=document.documentElement),t.__&&t.__(e,i),f=(o="function"==typeof r)?m:r&&r.__k||i.__k,u=[],c=[],B(i,e=(!o&&r||i).__k=$(I,m,[e]),f||b,b,i.namespaceURI,!o&&r?[r]:f?m:i.firstChild?n.call(i.childNodes):m,u,!o&&r?r:f?f.__e:i.firstChild,o,c),G(u,e,c),e.props.children=m}n=k.slice,t={__e:function(n,t,e,i){for(var r,o,f;t=t.__;)if((r=t.__c)&&!r.__)try{if((o=r.constructor)&&o.getDerivedStateFromError!=m&&(r.setState(o.getDerivedStateFromError(n)),f=r.__d),r.componentDidCatch!=m&&(r.componentDidCatch(n,i||{}),f=r.__d),f)return r.__E=r}catch(t){n=t}throw n}},e=0,i=function(n){return n!=m&&n.constructor===g},P.prototype.setState=function(n,t){var e;e=this.__s!=m&&this.__s!=this.state?this.__s:this.__s=M({},this.state),"function"==typeof n&&(n=n(M({},e),this.props)),n&&M(e,n),n!=m&&this.__v&&(t&&this._sb.push(t),L(this))},P.prototype.forceUpdate=function(n){this.__v&&(this.__e=!0,n&&this.__h.push(n),L(this))},P.prototype.render=I,r=[],f="function"==typeof Promise?Promise.prototype.then.bind(Promise.resolve()):setTimeout,u=function(n,t){return n.__v.__b-t.__v.__b},T.__r=0,c=Math.random().toString(8),a="__d"+c,s="__a"+c,h=/(PointerCapture)$|Capture$/i,l=0,p=q(!1),y=q(!0),d=0,v={__proto__:null,render:X,hydrate:function n(t,e){X(t,e,n)},createElement:$,h:$,Fragment:I,createRef:function(){return{current:m}},isValidElement:i,Component:P,cloneElement:function(t,e,i){var r,o,f,u,c=M({},t.props);for(f in t.type&&t.type.defaultProps&&(u=t.type.defaultProps),e)"key"==f?r=e[f]:"ref"==f?o=e[f]:c[f]=e[f]===g&&u!=g?u[f]:e[f];return arguments.length>2&&(c.children=arguments.length>3?n.call(arguments,2):i),A(t.type,c,r||t.key,o||t.ref,m)},createContext:function(n){function t(n){var e,i;return this.getChildContext||(e=new Set,(i={})[t.__c]=this,this.getChildContext=function(){return i},this.componentWillUnmount=function(){e=m},this.shouldComponentUpdate=function(n){this.props.value!=n.value&&e.forEach(function(n){n.__e=!0,L(n)})},this.sub=function(n){e.add(n);var t=n.componentWillUnmount;n.componentWillUnmount=function(){e&&e.delete(n),t&&t.call(n)}}),n.children}return t.__c="__cC"+d++,t.__=n,t.Provider=t.__l=(t.Consumer=function(n,t){return n.children(t)}).contextType=t,t},toChildArray:function n(t,e){return e=e||[],t==m||"boolean"==typeof t||(C(t)?t.some(function(t){n(t,e)}):e.push(t)),e},options:t},typeof module<"u"?module.exports=v:self.preact=v});
+//# sourceMappingURL=preact.min.umd.js.map
+</script><script>const {h,render,Component:PC}=preact;class DCLogic extends PC{}
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = {
+      sel: 1, U: '年', when: 3, P3: '', TU: '小時', 
+      v: { a2: '', a3: '', a6: '', b2: '', b3: '', d1: '', d2: '', d3: '', e1: '', e2: '' }
+    };
+    this.panelEl = null;
+    this.panel = (el) => { this.panelEl = el; };
+  }
+  pick(n) {
+    this.setState({ sel: n }, () => {
+      if (!this.panelEl) return;
+      const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      this.panelEl.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+    });
+  }
+  put(k, val) {
+    const next = {};
+    {
+      val = val.replace(/[０-９．]/g, (x) => String.fromCharCode(x.charCodeAt(0) - 65248)).slice(0, 14);
+      if (/^[\d,]*\.?\d*$/.test(val)) {
+        const c = val.replace(/,/g, '').split('.');
+        val = c[0].slice(0, 9).replace(/\B(?=(\d{3})+$)/g, ',') + (c.length > 1 ? '.' + c[1].slice(0, 1) : '');
       }
-      function paintUnits() {
-        document.querySelectorAll('.unitBtn').forEach(function (b) {
-          var on = b.getAttribute('data-unit') === unit;
-          b.classList.toggle('btn-gold', on); b.style.color = on ? '' : '#A1A1AA'; b.setAttribute('aria-pressed', String(on));
-        });
-        document.getElementById('salaryHint').textContent = unit === 'month' ? '以月薪 × 12 個月換算；有年終獎金的話，切換成「年薪」填總額更準確' : '請填全年總收入（含年終獎金）';
+      const uk = { a6: 'U' }[k];
+      if (uk && /[年月]/.test(val)) next[uk] = val.includes('年') ? '年' : '月';
+      if (k === 'a3' && /[天日時]/.test(val)) next.TU = val.includes('時') ? '小時' : '天';
+    }
+    this.setState((s) => ({ ...next, v: { ...s.v, [k]: val } }));
+  }
+  // 「3」「3,000」「6萬」「三年」「十二」「兩年半」「半年」都讀得到
+  read(t) {
+    t = String(t).replace(/,/g, '').replace(/小時/g, '');
+    const half = t.includes('半') ? 0.5 : 0;
+    const big = /[萬万]/.test(t) ? 10000 : 1;
+    const m = t.match(/\d+\.?\d*|\.\d+/);
+    if (m) return (parseFloat(m[0]) * (/千/.test(t) ? 1000 : 1) + half) * big;
+    const D = { 零: 0, 一: 1, 二: 2, 兩: 2, 两: 2, 三: 3, 四: 4, 五: 5, 六: 6, 七: 7, 八: 8, 九: 9 }, P = { 十: 10, 百: 100, 千: 1000 };
+    const part = (w) => {
+      let sum = 0, d = null;
+      for (const c of w) {
+        if (c in D) d = D[c];
+        else if (c in P) { sum += (d === null ? 1 : d) * P[c]; d = null; }
       }
-      function paintStart() {
-        document.querySelectorAll('.startBtn').forEach(function (b) {
-          var on = +b.getAttribute('data-m') === months && (!!b.getAttribute('data-never')) === never;
-          b.classList.toggle('btn-gold', on); b.style.color = on ? '' : '#D4D4D8'; b.setAttribute('aria-pressed', String(on));
-        });
-      }
-      function calc() {
-        var v = Math.max(0, parseFloat(salary.value) || 0);
-        var cur = (unit === 'month' ? v * 12 : v) / HOURS_YEAR;
-        var hrs = +idealR.value, gap = cur * hrs, perYear = gap * 52, loss = perYear / 12 * months;
-        document.getElementById('curHr').textContent = fmt(cur);
-        document.getElementById('gap').textContent = fmt(gap);
-        document.getElementById('loss').textContent = fmt(loss);
-        var label = document.getElementById('lossLabel'), note = document.getElementById('lossNote'), formula = document.getElementById('formula');
-        if (months === 0) {
-          label.textContent = '現在開始，你不必付出這筆代價';
-          note.innerHTML = segN('最划算的開始時間，') + segN('永遠是現在。');
-          formula.innerHTML = seg('每多等 1 年，') + seg('就流失 NT$ ' + fmt(perYear) + ' 的時間價值');
-        } else {
-          label.textContent = never ? '如果 3 年都沒開始，你沒意識到的損失' : (months === 6 ? '晚半年開始，你沒意識到的損失' : '晚 ' + span(months) + '開始，你沒意識到的損失');
-          note.innerHTML = segN('這些時間不會出現在你的存摺上，') + '<br>' + segN('也沒有累積成你的資產。');
-          formula.innerHTML = seg('公式：時薪 ' + fmt(cur)) + seg('× 每週 ' + hrs + ' 小時') + seg('× 52 週 ＝ 每年 NT$ ' + fmt(perYear) + '，') + seg('再 × ' + (months / 12).toFixed(months % 12 ? 1 : 0) + ' 年');
-        }
-        fitLoss();
-      }
-      idealN.value = idealR.value;
-      idealR.addEventListener('input', function () { idealN.value = idealR.value; calc(); });
-      idealN.addEventListener('input', function () { var v = parseFloat(idealN.value); if (isNaN(v)) return; idealTouched = true; idealR.value = Math.min(+idealR.max, Math.max(+idealR.min, v)); calc(); });
-      idealN.addEventListener('change', function () { idealN.value = idealR.value; });
-      salary.addEventListener('input', calc);
-      document.querySelectorAll('.unitBtn').forEach(function (b) {
-        b.addEventListener('click', function () {
-          var next = b.getAttribute('data-unit'); if (next === unit) return;
-          var v = parseFloat(salary.value) || 0;
-          salary.value = next === 'year' ? Math.round(v * 12) : Math.round(v / 12);
-          salary.step = next === 'year' ? 10000 : 1000; unit = next; paintUnits(); calc();
-        });
-      });
-      document.querySelectorAll('.startBtn').forEach(function (b) {
-        b.addEventListener('click', function () { months = +b.getAttribute('data-m'); never = !!b.getAttribute('data-never'); paintStart(); calc(); });
-      });
-      window.addEventListener('resize', fitLoss);
-      paintUnits(); paintStart(); calc();
-    })();
-  </script>
-</body>
-</html>
+      return sum + (d || 0);
+    };
+    const [x, y] = t.split(/[萬万]/);
+    return big > 1 ? (part(x) + half) * big + part(y || '') : part(t) + half;
+  }
+  renderVals() {
+    const { sel, when, P3, v, U, TU } = this.state;
+    const num = (k) => Math.max(0, this.read(v[k]) || 0);
+    const f = (x, d = 0) => x.toLocaleString('zh-TW', { maximumFractionDigits: d });
+
+    // 三個情境都只用讀者填的數字，不換算時薪、不放假設；每個數字下方附算式
+
+    // 還沒有結果時，不留空白和分隔線
+    const gapTop = (x) => (x ? { mt: 'clamp(40px, 5vw, 64px)', pt: '32px', bt: '1px solid #D9C6AC' } : { mt: '0', pt: '0', bt: '0' });
+    // 情境一：帳面上省下的（投資金額、時間）對照真正失去的天數；不換算收入或時薪，全部用讀者填的數字
+    const filled = (k) => num(k) > 0 || /[0零]/.test(v[k]);
+    const span = num('a6'), since = f(span, 1) + ' ' + (U === '年' ? '年' : '個月');
+    const cost1 = num('a2'), need = num('a3');
+    const ask1 = [['a6', '想了多久'], ['a2', '需要投資金額'], ['a3', '需要時間']];
+    const isOk = ([k]) => (k === 'a6' ? num(k) > 0 : filled(k));
+    const days1 = Math.max(1, Math.round(span * (U === '年' ? 365 : 365 / 12)));
+    const lost = ask1.every(isOk) ? days1 : 0;
+    // 投入平均分到想的這段時間：每月多少元、每天多少分鐘。攤不出合理數字（太短或每天超過 3 小時）就不顯示
+    const mon1 = U === '年' ? span * 12 : span, day1 = (TU === '天' ? need * 8 : need) * 60 / days1;
+    const wan = (n) => (n >= 10000 && n % 1000 === 0 ? f(n / 10000, 1) + ' 萬' : f(n) + ' 元');   // 750,000 → 75 萬
+    const fromT = f(need, 1) + ' ' + TU + (TU === '天' ? '（一天 8 小時）' : '') + ' ÷ ' + f(days1) + ' 天';
+    const okGo = mon1 >= 2 && day1 <= 180;
+    const go = !okGo ? [] : [cost1 ? { a: '每個月只要留', n: f(Math.ceil(cost1 / mon1)), u: '元', from: wan(cost1) + (wan(cost1).endsWith('萬') ? '元' : '') + ' ÷ ' + f(mon1, 1) + ' 個月' } : null, need ? (day1 < 1 ? { a: '每天不到', n: '1', u: '分鐘', from: fromT } : { a: '每天只要', n: f(day1, day1 < 10 ? 1 : 0), u: '分鐘', from: fromT }) : null].filter(Boolean);
+    const size = (t) => (t.length > 9 ? 'clamp(40px, 6vw, 84px)' : t.length > 7 ? 'clamp(52px, 7.4vw, 100px)' : 'clamp(64px, 8.4vw, 116px)');
+    const saved = [cost1 ? { a: '少花', n: wan(cost1).slice(0, -2), u: wan(cost1).endsWith('萬') ? '萬元' : '元' } : null, need ? { a: '不用投入', n: f(need, 1), u: TU } : null].filter(Boolean);
+    const r1 = {
+      ok: !!lost, ...gapTop(lost),
+      n: f(lost), u: '天', from: U === '年' ? f(span, 1) + ' 年 × 365 天' : f(span, 1) + ' 個月 × 平均每月 30.4 天', s: size(f(lost)), since, go: go.length ? go : null, saved: saved.length ? saved : [{ a: '少花', n: '0', u: '元' }]
+    };
+
+    // 情境二：沿用 Ginger 原本計算機的算法——時薪 × 每週歸零的時數 × 打算再等多久
+    const WHEN = [['現在', 52, '如果繼續重複，1 年的成本是這'], ['3 個月後', 13], ['半年後', 26], ['1 年後', 52], ['2 年後', 104], ['還沒想過', 52, '每重複 1 年，成本是這']];
+    const whens = WHEN.map(([t], i) => ({ t, on: when === i ? 'true' : 'false', pick: () => this.setState({ when: i }) }));
+    const [wt, wk, wl] = WHEN[when], hr2 = num('b2'), rate = Math.round(num('b3') * 12 / 2000);
+    const week2 = Math.round(hr2 * rate), no2 = week2 * wk;
+    const r2 = {
+      rate: rate ? f(rate) : '？', ok: !!no2, ...gapTop(no2), saved: [{ a: '每週只花', n: f(hr2, 1), u: '小時' }],
+      lead: wl || '重複' + (/^\d/.test(wt) ? ' ' : '') + wt.replace('後', '') + '，成本是這', n: f(no2), u: '元', s: size(f(no2)),
+      from: '時薪 ' + f(rate) + ' 元 × 每週 ' + f(hr2, 1) + ' 小時 × ' + wk + ' 週', more: null,
+      go: true, hrs: f(hr2 * wk, 1)
+    };
+
+    // 情境三（補救）：主要數字和第二個數字；其中一個填 0 就只顯示另一個
+    const pair = (x, y) => (x && x.x ? [x, y && y.x ? y : null] : [y && y.x ? y : null, null]);
+    const show = (m) => ({ ok: !!m, ...gapTop(m), n: m ? f(m.x, 1) : '', u: m ? m.u : '', from: m ? m.from : '', s: size(m ? f(m.x, 1) : '') });
+    const second = (k) => (k ? { n: f(k.x, 1), u: k.u, from: k.from } : null);
+    const d1 = num('d1'), ok4 = d1 > 0 && filled('d2') && filled('d3');
+    const [m4, k4] = ok4 ? pair({ x: d1 * num('d3'), u: '天', from: '一年 ' + f(d1) + ' 次 × 每次休息 ' + f(num('d3'), 1) + ' 天' }, { x: d1 * num('d2'), u: '元', from: '一年 ' + f(d1) + ' 次 × 每次看診 ' + f(num('d2')) + ' 元' }) : [null, null];
+    const pa = P3 === 'a', pb = P3 === 'b', gapM = num('e2'), inc = num('e1');
+    const paths = [['a', '第二職涯價值曲線', '為自己的發展，佈局下一步'], ['b', '照顧身體', '提早看見自己平常的狀態']].map(([k, t, sub]) => ({ t, sub, on: P3 === k ? 'true' : 'false', pick: () => this.setState({ P3: k }) }));
+    const r3 = pa
+      ? { ...show(inc && gapM ? { x: Math.round(inc * gapM), u: '元', from: '月收入 ' + f(inc) + ' 元 × ' + f(gapM, 1) + ' 個月' } : null), more: null, go: true, lead: '到時候才補救，成本是這', saved: [{ a: '現在每個月有', n: f(inc), u: '元' }] }
+      : { ...show(pb ? m4 : null), more: second(k4), go: true, lead: '補救的成本，每年是這', saved: [num('d2') ? { a: '每次看診', n: f(num('d2')), u: '元' } : { a: '每次休息', n: f(num('d3'), 1), u: '天' }] };
+
+    const names = ['想投資的，一直沒有開始', '同一件事，每次都重新來', '等事情發生，才來補救'];
+    const res = [r1, r2, r3][sel - 1];
+
+    // 示意圖：實線、色塊、虛線
+    const pics = [
+      ['M13 6H35M13 42H35M16 6V12C16 18 22 20 22 24C22 28 16 30 16 36V42M32 6V12C32 18 26 20 26 24C26 28 32 30 32 36V42', 'M18.5 40C19 35 22 33 24 32C26 33 29 35 29.5 40Z', 'M24 21V30'],
+      ['M38 18A16 16 0 0 0 10 17M10 30A16 16 0 0 0 38 31M9 8V17.5H18.5M39 40V30.5H29.5', 'M24 20.5A3.5 3.5 0 1 0 24 27.5A3.5 3.5 0 1 0 24 20.5Z', ''],
+      ['M11.2 26.9L26.9 11.2A7 7 0 0 1 36.8 21.1L21.1 36.8A7 7 0 0 1 11.2 26.9ZM15.9 22.2L25.8 32.1M22.2 15.9L32.1 25.8', 'M15.9 22.2L22.2 15.9L32.1 25.8L25.8 32.1Z', '']
+    ];
+    const rows = names.map((name, i) => {
+      const n = i + 1, on = sel === n;
+      return {
+        name, d1: pics[i][0], d2: pics[i][1], d3: pics[i][2], on: on ? 'true' : 'false', pick: () => this.pick(n),
+        color: on ? '#8A5427' : '#2B211C', weight: on ? '700' : '400'
+      };
+    });
+
+    const pickOf = (list, cur, key) => list.map(([k, t]) => ({ t, on: cur === k ? 'true' : 'false', pick: () => this.setState({ [key]: k }) }));
+    const units = pickOf([['月', '月'], ['年', '年']], U, 'U'), tunits = pickOf([['小時', '小時'], ['天', '天']], TU, 'TU');
+    const bar = {
+      show: res.ok,
+      top: sel === 1 ? '帳面上，你只看到' + (cost1 || !need ? '少花 ' + wan(cost1) + (cost1 >= 10000 && cost1 % 1000 === 0 ? '元' : '') : '不用投入 ' + f(need, 1) + ' ' + TU)
+        : sel === 2 ? '帳面上，你只看到每週 ' + f(hr2, 1) + ' 小時' : sel === 3 ? '帳面上，你只看到' + r3.saved[0].a + ' ' + r3.saved[0].n + ' ' + r3.saved[0].u : '',
+      label: ['不行動的成本，是這', r2.lead, r3.lead][sel - 1],
+      value: res.n + ' ' + res.u
+    };
+
+    const on = {};
+    Object.keys(v).forEach((k) => { on[k] = (e) => this.put(k, e.target.value); });
+    return {
+      rows, v, on, units, tunits, whens, paths, pa: pa, pb: pb, bar, r1, r2, r3, panel: this.panel,
+      s1: sel === 1, s2: sel === 2, s3: sel === 3
+    };
+  }
+}
+
+const get=(o,p)=>p.trim().split('.').reduce((a,k)=>a==null?a:a[k],o);
+const whole=/^\s*\{\{([^}]+)\}\}\s*$/;
+const val=(x,c)=>{const m=x.match(whole);return m?get(c,m[1]):x.replace(/\{\{([^}]+)\}\}/g,(_,p)=>get(c,p)??'')};
+const kids=(n,c)=>[...n.childNodes].map(k=>node(k,c));
+function node(n,c){
+ if(n.nodeType===3)return n.data.includes('{{')?String(val(n.data,c)??''):n.data;
+ if(n.nodeType!==1)return null;
+ const g=n.localName;
+ if(g==='sc-if')return val(n.getAttribute('value'),c)?h(preact.Fragment,{key:n.getAttribute('value')},kids(n,c)):null;
+ if(g==='sc-for')return get(c,n.getAttribute('list').replace(/[{}]/g,'')).map((x,i)=>h(preact.Fragment,{key:i},kids(n,{...c,[n.getAttribute('as')]:x})));
+ const p={};for(const a of n.attributes)p[a.name==='onchange'?'oninput':a.name==='onclick'?'onclick':a.name]=val(a.value,c);
+ return h(n.namespaceURI.endsWith('svg')?n.tagName:g,p,kids(n,c))}
+const T=document.getElementById('t').content;
+class App extends Component{render(){return kids(T,this.renderVals())}}
+render(h(App),document.getElementById('app'));</script></body></html>
